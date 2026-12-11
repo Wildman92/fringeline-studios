@@ -1,0 +1,3169 @@
+/* FRINGELINE SIGNATURE V1
+   Obsidian & Crimson Material System */
+
+:root {
+  --bg: #070709;
+  --surface: #101014;
+  --surface-2: #1b1b21;
+  --border: #303037;
+  --crimson: #dc2626;
+  --crimson-bright: #ff6262;
+  --muted: #adb0ba;
+  --material-edge: rgba(255,255,255,.10);
+  --material-shadow: 0 18px 48px rgba(0,0,0,.45);
+}
+
+body {
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(130,15,25,.09),
+      transparent 650px
+    ),
+    #070709;
+}
+
+/* Architectural glass header */
+
+header {
+  background: linear-gradient(
+    180deg,
+    rgba(26,26,31,.96),
+    rgba(7,7,9,.94)
+  );
+  border-bottom: 1px solid rgba(220,38,38,.32);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.06),
+    0 8px 30px rgba(0,0,0,.35);
+}
+
+.logo-txt {
+  text-shadow: 0 2px 8px #000;
+}
+
+.logo-txt span {
+  color: #ef4444;
+}
+
+/* Flagship optical chamber */
+
+.hero-flagship {
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 50% 32%,
+      rgba(170,20,30,.22),
+      transparent 52%
+    ),
+    radial-gradient(
+      ellipse at 50% 0%,
+      #202026,
+      transparent 65%
+    ),
+    linear-gradient(
+      180deg,
+      #0c0c10,
+      #050507
+    );
+}
+
+.hero-flagship::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(220,38,38,.42),
+      transparent
+    ) bottom / 100% 1px no-repeat,
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 79px,
+      rgba(255,255,255,.018) 79px 80px
+    );
+}
+
+.hero-flagship img {
+  filter: drop-shadow(
+    0 14px 32px rgba(0,0,0,.65)
+  );
+}
+
+.hero-flagship h1 {
+  text-shadow: 0 3px 18px rgba(0,0,0,.7);
+}
+
+.motto-engraved {
+  background: linear-gradient(
+    180deg,
+    #ffb0a6,
+    #f05252 38%,
+    #b91c26 80%,
+    #ef5555
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(
+    0 3px 10px rgba(220,38,38,.25)
+  );
+}
+
+/* Machined crimson controls */
+
+.btn {
+  background: linear-gradient(
+    180deg,
+    #d52b35,
+    #a8101c 55%,
+    #760b14
+  );
+  border: 1px solid #e34b51;
+  border-radius: 7px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.24),
+    inset 0 -2px 0 rgba(0,0,0,.25),
+    0 5px 14px rgba(0,0,0,.35);
+  text-shadow: 0 1px 3px #650810;
+}
+
+.btn:hover {
+  background: linear-gradient(
+    180deg,
+    #eb414b,
+    #bb1523 60%,
+    #8e101a
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.3),
+    0 6px 24px rgba(220,38,38,.24);
+}
+
+.btn-ghost {
+  background: linear-gradient(
+    180deg,
+    #24242b,
+    #111115
+  );
+  border-color: #414149;
+  text-shadow: none;
+}
+
+.btn-ghost:hover {
+  background: linear-gradient(
+    180deg,
+    #302127,
+    #151116
+  );
+  border-color: #b9333d;
+}
+
+/* Structural metrics rail */
+
+.metrics {
+  background: linear-gradient(
+    180deg,
+    #202027,
+    #101014 22%,
+    #0b0b0e
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.08),
+    inset 0 -1px 0 rgba(220,38,38,.22),
+    0 12px 35px rgba(0,0,0,.3);
+}
+
+.metric {
+  position: relative;
+  text-align: center;
+}
+
+.metric strong {
+  color: #f4f4f6;
+  text-shadow: 0 3px 12px #000;
+}
+
+.metric::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 30%;
+  right: 30%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #dc2626,
+    transparent
+  );
+}
+
+/* Obsidian structural surfaces */
+
+.card,
+.intake-box,
+.cta-banner {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  background: linear-gradient(
+    145deg,
+    #202027 0%,
+    #131318 35%,
+    #0b0b0e 100%
+  );
+  border: 1px solid #35353d;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 1px 0 var(--material-edge),
+    inset 0 -1px 0 rgba(0,0,0,.7),
+    var(--material-shadow);
+}
+
+.card.featured,
+.cta-banner {
+  border-color: #703039;
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(170,20,30,.12),
+      transparent 60%
+    ),
+    linear-gradient(
+      145deg,
+      #242027,
+      #111115 50%,
+      #09090b
+    );
+}
+
+.card:hover {
+  border-color: #a93740;
+  box-shadow:
+    inset 0 1px 0 var(--material-edge),
+    0 20px 45px rgba(0,0,0,.5),
+    0 0 24px rgba(220,38,38,.06);
+}
+
+.card h3,
+.sec-head h2,
+.page-title {
+  text-shadow: 0 2px 10px rgba(0,0,0,.5);
+}
+
+.price-line {
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+/* Recessed data surfaces */
+
+.compare {
+  background: linear-gradient(
+    145deg,
+    #141419,
+    #0b0b0e
+  );
+  box-shadow: var(--material-shadow);
+}
+
+.compare th {
+  background: linear-gradient(
+    180deg,
+    #28282f,
+    #19191e
+  );
+}
+
+.compare tbody tr:hover {
+  background: rgba(255,255,255,.025);
+}
+
+input:not([type="hidden"]),
+select,
+textarea {
+  background: linear-gradient(
+    180deg,
+    #08080b,
+    #101014
+  );
+  box-shadow: inset 0 2px 7px rgba(0,0,0,.4);
+  color-scheme: dark;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #e34b51;
+  box-shadow:
+    inset 0 2px 7px rgba(0,0,0,.4),
+    0 0 0 3px rgba(220,38,38,.12);
+}
+
+/* Home-specific architecture panels */
+
+body .arch-panel {
+  background: linear-gradient(
+    145deg,
+    #1c1c22,
+    #0c0c10
+  );
+  box-shadow:
+    inset 0 1px 0 var(--material-edge),
+    var(--material-shadow);
+}
+
+body .arch-specs {
+  background: #08080b;
+  box-shadow: inset 0 3px 12px rgba(0,0,0,.6);
+}
+
+body .arch-tab {
+  background: linear-gradient(
+    180deg,
+    #222228,
+    #111115
+  );
+}
+
+body .arch-tab.active {
+  background: linear-gradient(
+    180deg,
+    #431b23,
+    #201016
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.1);
+}
+
+body .faq-item {
+  background: linear-gradient(
+    145deg,
+    #1a1a20,
+    #101014
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+/* Accessible interaction */
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #ff7777;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .hero-flagship {
+    padding: 52px 0 !important;
+  }
+
+  section {
+    padding: 54px 0;
+  }
+
+  .card,
+  .intake-box {
+    padding: 22px;
+  }
+
+  .metric {
+    padding: 20px 12px;
+  }
+
+  .metric strong {
+    font-size: 1.4rem;
+  }
+
+  .metric span {
+    font-size: .72rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .card:hover,
+  .btn:hover {
+    transform: none;
+  }
+}
+
+/* ==================================================
+   FRINGELINE OPTICAL ENVIRONMENT V1
+   Cinematic spatial architecture
+   ================================================== */
+
+.signature-home {
+    --optic-x: 50%;
+    --optic-y: 35%;
+}
+
+.signature-home .hero-flagship {
+    padding: clamp(32px, 5vw, 72px) 0 70px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 30%,
+            #241219,
+            transparent 58%
+        ),
+        linear-gradient(
+            180deg,
+            #08080b,
+            #101014 55%,
+            #050507
+        );
+}
+
+.signature-home .hero-flagship::before {
+    display: none;
+}
+
+.optical-environment {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.horizon-architecture {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+}
+
+.optical-spotlight {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse 440px 300px
+            at var(--optic-x) var(--optic-y),
+            rgba(190,25,38,.15),
+            transparent 100%
+        );
+}
+
+.optical-vignette {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            #07070940,
+            transparent 25%,
+            transparent 65%,
+            #070709
+        ),
+        radial-gradient(
+            ellipse at center,
+            transparent 40%,
+            #070709a0 100%
+        );
+}
+
+/* Original emblem — cinematic presentation */
+
+.flagship-emblem {
+    position: relative;
+    width: min(100%, 740px);
+    margin: 0 auto;
+}
+
+.flagship-emblem img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+
+    filter:
+        drop-shadow(0 12px 26px #00000090)
+        drop-shadow(0 0 22px #bf142526);
+}
+
+.flagship-emblem::before {
+    content: "";
+    position: absolute;
+    inset: 12% 5%;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            #c51b2920,
+            transparent 70%
+        );
+}
+
+/* Engraved signature typography */
+
+.signature-home .motto-engraved {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(1.7rem, 3.6vw, 2.8rem);
+    line-height: 1.3;
+    letter-spacing: .015em;
+    margin: 0 0 26px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffd4ca,
+            #ef6565 45%,
+            #b52b37 95%
+        );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 2px 10px #e1223020);
+}
+
+.signature-home .hero-flagship h1 {
+    font-family: system-ui, sans-serif;
+    font-weight: 650;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 1.13;
+    letter-spacing: -.035em;
+    max-width: 950px;
+    margin: 0 auto 22px;
+}
+
+.signature-home .hero-sub {
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    line-height: 1.8;
+    max-width: 680px;
+    color: #b8b9c3;
+}
+
+/* Adaptive optical material surfaces */
+
+.signature-home .card,
+.signature-home .cta-banner {
+    --local-x: 50%;
+    --local-y: 0%;
+    --optic-power: 0;
+
+    background:
+        radial-gradient(
+            ellipse 260px 200px
+            at var(--local-x) var(--local-y),
+            rgba(255,90,100,
+                calc(.13 * var(--optic-power))
+            ),
+            transparent
+        ),
+        linear-gradient(
+            150deg,
+            #27272e,
+            #151519 28%,
+            #0a0a0d 72%,
+            #17171c
+        ) padding-box,
+        linear-gradient(
+            140deg,
+            #66666d,
+            #303037 25%,
+            #19191e 70%,
+            #5b3039
+        ) border-box;
+
+    border: 1px solid transparent;
+
+    box-shadow:
+        inset 0 1px 0 #ffffff18,
+        inset 0 -2px 5px #00000080,
+        0 20px 50px #00000065;
+}
+
+.signature-home .card.featured {
+    border-color: #99343c;
+}
+
+.signature-home .card::before,
+.signature-home .cta-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #d5d5df80,
+            transparent
+        );
+}
+
+.signature-home .card h3 {
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -.025em;
+    font-size: 1.65rem;
+}
+
+.signature-home .price-line {
+    font-family: system-ui, sans-serif;
+    font-size: 1.7rem;
+    font-weight: 650;
+    letter-spacing: -.025em;
+}
+
+.signature-home .sec-head h2 {
+    font-family: system-ui, sans-serif;
+    font-weight: 650;
+    letter-spacing: -.035em;
+    line-height: 1.2;
+}
+
+.signature-home .tag {
+    color: #ff7979;
+}
+
+.signature-home .sec-head {
+    max-width: 780px;
+}
+
+.signature-home .wrap {
+    max-width: 1240px;
+}
+
+@media (max-width: 640px) {
+    .signature-home .hero-flagship {
+        padding: 30px 0 48px !important;
+    }
+
+    .signature-home .hero-flagship h1 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+    }
+
+    .signature-home .motto-engraved {
+        margin-bottom: 20px;
+    }
+
+    .signature-home .card h3 {
+        font-size: 1.4rem;
+    }
+
+    .horizon-architecture {
+        opacity: .65;
+    }
+}
+
+/* END FRINGELINE OPTICAL ENVIRONMENT V1 */
+
+/* ==================================================
+   FRINGELINE ACQUISITION ENGINE V1
+   Procedural spatial architecture
+   ================================================== */
+
+.engine-stage {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    margin-bottom: 24px;
+    border-radius: 14px;
+    border: 1px solid #3b3b45;
+
+    background:
+        radial-gradient(
+            ellipse at 40% 45%,
+            #341319,
+            transparent 58%
+        ),
+        linear-gradient(
+            145deg,
+            #19191f,
+            #08080b 45%,
+            #101014
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff12,
+        inset 0 -4px 12px #00000080,
+        0 24px 55px #00000065;
+}
+
+.engine-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 19px 24px;
+
+    font-family: ui-monospace, monospace;
+    font-size: .68rem;
+    letter-spacing: .13em;
+    color: #a4a4b0;
+
+    border-bottom: 1px solid #ffffff0b;
+}
+
+.engine-heading span:first-child {
+    color: #ff777f;
+}
+
+.acquisition-model {
+    display: block;
+    width: min(100%, 940px);
+    height: auto;
+    margin: 28px auto 0;
+    font-family: system-ui, sans-serif;
+}
+
+.engine-layer {
+    opacity: .65;
+    transition: opacity .35s ease;
+}
+
+.engine-halo {
+    opacity: 0;
+    transition: opacity .35s ease;
+}
+
+.engine-rail,
+.engine-core,
+.engine-cell {
+    opacity: .3;
+    transition: opacity .35s ease;
+}
+
+.engine-stage[data-selected="0"] [data-layer="0"],
+.engine-stage[data-selected="1"] [data-layer="1"],
+.engine-stage[data-selected="2"] [data-layer="2"] {
+    opacity: 1;
+}
+
+.engine-stage[data-selected="0"] [data-layer="0"] :is(.engine-halo,.engine-rail,.engine-core,.engine-cell),
+.engine-stage[data-selected="1"] [data-layer="1"] :is(.engine-halo,.engine-rail,.engine-core,.engine-cell),
+.engine-stage[data-selected="2"] [data-layer="2"] :is(.engine-halo,.engine-rail,.engine-core,.engine-cell) {
+    opacity: 1;
+}
+
+.engine-readout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 20px;
+
+    font-family: ui-monospace, monospace;
+    font-size: .74rem;
+    letter-spacing: .16em;
+    color: #ff8189;
+
+    border-top: 1px solid #ffffff0c;
+
+    background:
+        linear-gradient(
+            180deg,
+            #141419,
+            #0a0a0d
+        );
+}
+
+.engine-indicator {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ff5362;
+    box-shadow: 0 0 10px #ff2636;
+}
+
+.signature-home .arch-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.signature-home .arch-tab {
+    min-height: 58px;
+    border-radius: 8px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.signature-home .arch-tab.active {
+    border-color: #d54a55;
+
+    box-shadow:
+        inset 0 1px 0 #ffffff19,
+        inset 0 -2px 0 #dc2636,
+        0 4px 18px #dc263612;
+}
+
+.signature-home .arch-panel {
+    border-radius: 12px;
+    border-left: 3px solid #dc2636;
+    padding: 32px;
+}
+
+.signature-home .arch-panel[hidden] {
+    display: none !important;
+}
+
+.signature-home .arch-panel.active {
+    grid-template-columns:
+        minmax(0, 1.4fr) minmax(0, 1fr);
+}
+
+.signature-home .arch-panel h3 {
+    font-family: system-ui, sans-serif !important;
+    font-weight: 600;
+    letter-spacing: -.025em;
+}
+
+.signature-home .arch-specs {
+    border-color: #393940;
+    padding: 22px;
+    min-width: 0;
+}
+
+.signature-home .arch-specs div {
+    padding: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.signature-home .arch-specs span:last-child {
+    color: #ff777f;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+
+    .signature-home .arch-tabs {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .signature-home .arch-panel.active {
+        grid-template-columns: 1fr;
+    }
+
+    .signature-home .arch-panel {
+        padding: 20px;
+    }
+
+    .engine-heading {
+        padding: 14px;
+        font-size: .55rem;
+        flex-wrap: wrap;
+    }
+
+    .acquisition-model {
+        margin-top: 20px;
+    }
+
+    .engine-readout {
+        font-size: .62rem;
+        letter-spacing: .08em;
+    }
+}
+
+/* END FRINGELINE ACQUISITION ENGINE V1 */
+
+/* ==================================================
+   FRINGELINE PRODUCTION EXHIBITION V1
+   Cinematic product presentation
+   ================================================== */
+
+.exhibition {
+    isolation: isolate;
+    overflow: hidden;
+    position: relative;
+
+    border: 1px solid #484850;
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            155deg,
+            #202026,
+            #0a0a0d 32%,
+            #101014
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff15,
+        0 30px 70px #00000080;
+}
+
+.exhibition-header,
+.exhibition-caption {
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 20px 26px;
+
+    font: .68rem ui-monospace, monospace;
+    letter-spacing: .13em;
+    color: #a9a9b3;
+
+    background:
+        linear-gradient(
+            180deg,
+            #202026,
+            #111115
+        );
+}
+
+.exhibition-header {
+    border-bottom: 1px solid #ffffff12;
+}
+
+.exhibition-header span:first-child {
+    color: #ff777f;
+}
+
+.exhibition-caption {
+    border-top: 1px solid #ffffff10;
+}
+
+.exhibition-scene {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    aspect-ratio: 1.55;
+    min-height: 260px;
+
+    background:
+        radial-gradient(
+            ellipse at 42% 42%,
+            #34141c,
+            #0c0c10 65%
+        );
+}
+
+.exhibition-ambient {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 55% 75%,
+            #d31f302b,
+            transparent 65%
+        ),
+        radial-gradient(
+            ellipse at 12% 10%,
+            #ffffff0c,
+            transparent 40%
+        );
+}
+
+.exhibition-grid {
+    position: absolute;
+    left: -30%;
+    right: -30%;
+    bottom: -38%;
+    height: 95%;
+
+    transform: perspective(350px) rotateX(56deg);
+    transform-origin: center top;
+
+    background-image:
+        linear-gradient(
+            #c92b3522 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            #c92b3522 1px,
+            transparent 1px
+        );
+
+    background-size: 50px 50px;
+
+    mask-image: linear-gradient(
+        transparent,
+        #000 40%,
+        transparent 95%
+    );
+
+    pointer-events: none;
+}
+
+/* Machined desktop enclosure */
+
+.desktop-device {
+    position: absolute;
+    z-index: 2;
+
+    top: 6%;
+    left: 6%;
+    width: 79%;
+
+    padding: 1.4% 1.1% .6%;
+
+    border: 1px solid #7b7b85;
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            155deg,
+            #676771,
+            #28282f 12%,
+            #101014 50%,
+            #424249
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff70,
+        inset 1px 0 0 #ffffff22,
+        0 30px 50px #00000090,
+        0 0 40px #a51d2920;
+
+    transition: transform .45s ease;
+}
+
+.desktop-camera {
+    position: absolute;
+    left: 50%;
+    top: .7%;
+
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+
+    background: #070709;
+    border: 1px solid #666670;
+}
+
+.desktop-display {
+    overflow: hidden;
+    border: 1px solid #070709;
+    border-radius: 3px;
+    background: #08080b;
+}
+
+.desktop-display img,
+.mobile-display img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.desktop-chin {
+    color: #b0b0ba;
+    font: clamp(4px, .55vw, 9px)
+        ui-monospace, monospace;
+
+    letter-spacing: .18em;
+    text-align: center;
+    padding: 1% 0 .4%;
+}
+
+.desktop-base {
+    position: absolute;
+    z-index: 1;
+    left: 2%;
+    top: 88%;
+    width: 89%;
+    height: 2.4%;
+
+    border-radius: 2px 2px 50% 50%;
+
+    background:
+        linear-gradient(
+            180deg,
+            #92929a,
+            #37373e 35%,
+            #121217
+        );
+
+    box-shadow: 0 18px 28px #00000090;
+}
+
+/* Precision mobile enclosure */
+
+.mobile-device {
+    position: absolute;
+    z-index: 4;
+
+    right: 4%;
+    bottom: 6%;
+    width: 21%;
+
+    padding: .65%;
+    border: 1px solid #9696a0;
+    border-radius: clamp(10px, 2vw, 25px);
+
+    background:
+        linear-gradient(
+            145deg,
+            #92929b,
+            #303037 15%,
+            #0c0c10 55%,
+            #686871
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff70,
+        -12px 20px 40px #00000090,
+        0 0 24px #e3263420;
+
+    transition: transform .45s ease;
+}
+
+.mobile-display {
+    overflow: hidden;
+    border: 1px solid #08080b;
+
+    border-radius:
+        clamp(7px, 1.4vw, 18px);
+
+    background: #08080b;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    .exhibition:hover .desktop-device {
+        transform: translate(-3px, -3px);
+    }
+
+    .exhibition:hover .mobile-device {
+        transform: translate(3px, -7px);
+    }
+}
+
+/* Project identity and specifications */
+
+.deployment-identity {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.2fr) minmax(0, 1fr);
+
+    gap: 36px;
+    padding: 36px 0;
+    align-items: center;
+}
+
+.deployment-description h3 {
+    font: 650 clamp(1.8rem, 3vw, 2.6rem)
+        system-ui, sans-serif;
+
+    letter-spacing: -.04em;
+    margin-bottom: 12px;
+}
+
+.deployment-description p {
+    color: var(--muted);
+    max-width: 530px;
+    margin-bottom: 24px;
+}
+
+.deployment-specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+
+    overflow: hidden;
+    border: 1px solid #393940;
+    border-radius: 10px;
+    background: #393940;
+}
+
+.deployment-specs > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 20px;
+    min-width: 0;
+    gap: 8px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #1e1e24,
+            #101014
+        );
+}
+
+.deployment-specs span {
+    color: #ff777f;
+    font: .65rem ui-monospace, monospace;
+    letter-spacing: .07em;
+}
+
+.deployment-specs strong {
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.deployment-details {
+    border: 1px solid #383840;
+    border-radius: 10px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #1c1c22,
+            #101014
+        );
+}
+
+.deployment-details summary {
+    padding: 20px 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.deployment-details[open] summary {
+    border-bottom: 1px solid #663039;
+}
+
+.deployment-details .compare {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+}
+
+@media (max-width: 768px) {
+
+    .deployment-identity {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .exhibition-header,
+    .exhibition-caption {
+        padding: 14px;
+        font-size: .55rem;
+    }
+
+    .desktop-device {
+        border-radius: 6px;
+    }
+
+    .exhibition-scene {
+        min-height: 0;
+    }
+
+    .deployment-specs > div {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 380px) {
+    .deployment-specs {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .exhibition:hover .desktop-device,
+    .exhibition:hover .mobile-device {
+        transform: none;
+    }
+}
+
+/* END FRINGELINE PRODUCTION EXHIBITION V1 */
+
+/* FRINGELINE SPATIAL ENGINE V2 */
+
+.engine-stage {
+    background:
+        radial-gradient(
+            ellipse at 40% 48%,
+            #40151e,
+            transparent 55%
+        ),
+        linear-gradient(
+            155deg,
+            #222229,
+            #08080b 35%,
+            #111116
+        );
+}
+
+.acquisition-model {
+    width: min(100%, 980px);
+    margin-top: 12px;
+}
+
+.engine-layer {
+    opacity: .78;
+}
+
+.engine-rail {
+    opacity: .45;
+}
+
+.engine-core {
+    opacity: .55;
+}
+
+.engine-stage .transmission-path {
+    stroke: #ff4959;
+    stroke-width: 1.2;
+}
+
+.engine-stage.transmitting .transmission-path {
+    animation: transmission-burst .95s ease-out both;
+}
+
+@keyframes transmission-burst {
+    0% {
+        stroke-dashoffset: 80;
+        stroke-width: 1;
+        opacity: .3;
+    }
+
+    35% {
+        stroke-width: 3;
+        opacity: 1;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        stroke-width: 1.2;
+        opacity: .55;
+    }
+}
+
+.engine-stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+
+    box-shadow:
+        inset 0 1px 0 #ffffff25,
+        inset 0 -1px 0 #dc263640,
+        inset 0 0 45px #00000030;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .engine-stage.transmitting .transmission-path {
+        animation: none;
+    }
+}
+
+/* END FRINGELINE SPATIAL ENGINE V2 */
+
+/* ==================================================
+   FRINGELINE FLAGSHIP V2
+   Cinematic entrance and optical depth
+   ================================================== */
+
+.signature-home .hero-flagship {
+    background:
+        radial-gradient(
+            ellipse at 50% 28%,
+            #321017,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 10% 0%,
+            #27272e,
+            transparent 42%
+        ),
+        linear-gradient(
+            165deg,
+            #101014,
+            #060608 60%,
+            #160b10
+        );
+}
+
+.flagship-atmosphere {
+    position: absolute;
+    inset: 0;
+
+    background:
+        conic-gradient(
+            from 140deg at 50% 28%,
+            transparent 0deg,
+            #df263512 20deg,
+            transparent 42deg,
+            transparent 70deg,
+            #ffffff08 90deg,
+            transparent 110deg,
+            transparent 360deg
+        );
+
+    mask-image:
+        radial-gradient(
+            ellipse at 50% 30%,
+            #000,
+            transparent 72%
+        );
+}
+
+.flagship-light-rail {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 58%;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #67121d 15%,
+            #f13a47 43%,
+            #ffc5c5 50%,
+            #f13a47 57%,
+            #67121d 85%,
+            transparent
+        );
+
+    box-shadow:
+        0 0 18px #dc263660,
+        0 0 50px #dc263640;
+}
+
+.flagship-reflection {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            115deg,
+            transparent 36%,
+            #ffffff06 47%,
+            #ffffff0b 50%,
+            transparent 64%
+        );
+
+    opacity: .5;
+}
+
+.flagship-emblem img {
+    filter:
+        drop-shadow(0 20px 30px #000000b0)
+        drop-shadow(0 0 36px #d6213030);
+
+    transition: transform .3s ease-out;
+}
+
+.flagship-emblem::after {
+    content: "";
+    position: absolute;
+    left: 18%;
+    right: 18%;
+    bottom: 4%;
+    height: 12%;
+
+    background:
+        radial-gradient(
+            ellipse,
+            #dc263625,
+            transparent 72%
+        );
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.signature-home .hero-flagship h1 {
+    color: #f4f4f6;
+
+    background:
+        linear-gradient(
+            175deg,
+            #ffffff 15%,
+            #e5e5eb 55%,
+            #aaaab6 100%
+        );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: none;
+}
+
+/* One-time cinematic entrance */
+
+@keyframes flagship-emerge {
+    from {
+        opacity: .65;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flagship-refraction {
+    from {
+        transform: translateX(-35%);
+        opacity: 0;
+    }
+
+    40% {
+        opacity: .65;
+    }
+
+    to {
+        transform: translateX(35%);
+        opacity: .2;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .flagship-emblem {
+        animation:
+            flagship-emerge .85s ease-out both;
+    }
+
+    .signature-home .motto-engraved {
+        animation:
+            flagship-emerge .9s ease-out both;
+    }
+
+    .signature-home .hero-flagship h1 {
+        animation:
+            flagship-emerge .95s ease-out both;
+    }
+
+    .flagship-reflection {
+        animation:
+            flagship-refraction 1.8s ease-out both;
+    }
+}
+
+/* Subtle physical response to pointer movement */
+
+@media (hover: hover) and (pointer: fine)
+       and (prefers-reduced-motion: no-preference) {
+
+    .flagship-emblem img {
+        transform:
+            perspective(1400px)
+            rotateY(var(--emblem-ry, 0deg))
+            rotateX(var(--emblem-rx, 0deg));
+    }
+}
+
+@media (max-width: 640px) {
+
+    .flagship-atmosphere {
+        opacity: .5;
+    }
+
+    .flagship-light-rail {
+        left: 0;
+        right: 0;
+        opacity: .65;
+    }
+}
+
+@media (forced-colors: active) {
+    .signature-home .hero-flagship h1 {
+        background: none;
+        -webkit-text-fill-color: currentColor;
+    }
+}
+
+/* END FRINGELINE FLAGSHIP V2 */
+
+
+/* ==================================================
+   FRINGELINE TRIPLE IGNITION V1
+   Three-stage cinematic logo illumination
+   ================================================== */
+
+@keyframes flagship-ignition {
+
+    0%, 100% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 36px #d6213030);
+    }
+
+    /* First ignition */
+
+    16% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 18px #ff343870)
+            drop-shadow(0 0 42px #dc263650);
+    }
+
+    32% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 16px #dc263625);
+    }
+
+    /* Second ignition */
+
+    48% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 25px #ff3438a0)
+            drop-shadow(0 0 55px #dc263670);
+    }
+
+    64% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 18px #dc263630);
+    }
+
+    /* Final ignition */
+
+    80% {
+        filter:
+            drop-shadow(0 20px 30px #000000b0)
+            drop-shadow(0 0 30px #ff4b40b0)
+            drop-shadow(0 0 70px #ef263680)
+            drop-shadow(0 0 90px #dc263630);
+    }
+}
+
+@keyframes flagship-ambient-ignition {
+
+    0%, 100% {
+        opacity: .15;
+    }
+
+    16% {
+        opacity: .4;
+    }
+
+    32% {
+        opacity: .1;
+    }
+
+    48% {
+        opacity: .65;
+    }
+
+    64% {
+        opacity: .12;
+    }
+
+    80% {
+        opacity: .9;
+    }
+}
+
+.signature-home .flagship-emblem::before {
+    inset: 5% -5%;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #ed182e60,
+            #ad142520 45%,
+            transparent 72%
+        );
+    opacity: .15;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .signature-home .flagship-emblem img {
+        animation:
+            flagship-ignition 2.7s ease-in-out .15s 1;
+    }
+
+    .signature-home .flagship-emblem::before {
+        animation:
+            flagship-ambient-ignition
+            2.7s ease-in-out .15s 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .signature-home .flagship-emblem img,
+    .signature-home .flagship-emblem::before {
+        animation: none !important;
+    }
+}
+
+/* END FRINGELINE TRIPLE IGNITION V1 */
+
+
+/* ==================================================
+   FRINGELINE SPATIAL PRECISION V1
+   Typography, composition and navigation
+   ================================================== */
+
+:root {
+    --signature-heading: system-ui, sans-serif;
+    --signature-serif: Georgia, serif;
+    --signature-mono: ui-monospace, monospace;
+}
+
+/* Sticky navigation containment */
+
+html {
+    overflow-x: clip;
+    scroll-padding-top: 100px;
+}
+
+body {
+    overflow-x: clip;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.nav {
+    height: 68px;
+}
+
+.logo-txt {
+    font-family: var(--signature-heading);
+    font-size: 1rem;
+    font-weight: 750;
+    letter-spacing: .13em;
+}
+
+.nav-links {
+    font-weight: 500;
+}
+
+.nav-links a:not(.btn) {
+    position: relative;
+}
+
+.nav-links a:not(.btn)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -9px;
+    height: 1px;
+    transform: scaleX(0);
+    background: #ed3444;
+    transition: transform .2s ease;
+}
+
+.nav-links a:not(.btn):hover::after,
+.nav-links a.active::after {
+    transform: scaleX(1);
+}
+
+/* Consistent architectural typography */
+
+.sec-head h2,
+.card h3,
+.page-title,
+.hero h1,
+.cta-banner h2,
+.price-line {
+    font-family: var(--signature-heading) !important;
+    letter-spacing: -.035em;
+    font-weight: 650;
+}
+
+.sec-head h2 {
+    line-height: 1.18;
+}
+
+.motto-engraved {
+    font-family: var(--signature-serif);
+}
+
+.metric strong {
+    font-family: var(--signature-heading);
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.035em;
+}
+
+.metric span {
+    line-height: 1.5;
+    display: block;
+}
+
+.tag {
+    font-family: var(--signature-mono);
+    font-size: .72rem;
+    letter-spacing: .12em;
+    font-weight: 600;
+}
+
+/* Flagship composition */
+
+@media (min-width: 769px) {
+
+    .signature-home .hero-flagship {
+        padding: clamp(24px, 3vh, 44px) 0
+                 clamp(32px, 5vh, 64px);
+    }
+
+    .signature-home .flagship-emblem {
+        width: min(100%, 690px, 78vh);
+    }
+
+    .signature-home .motto-engraved {
+        font-size: clamp(1.65rem, 3vw, 2.5rem);
+        margin-bottom: 18px;
+    }
+
+    .signature-home .hero-flagship h1 {
+        font-size: clamp(2rem, 3.6vw, 3.2rem);
+        margin-bottom: 16px;
+    }
+
+    .signature-home .hero-sub {
+        margin-bottom: 24px;
+        line-height: 1.65;
+    }
+
+    .signature-home .trust-note {
+        margin-top: 14px;
+    }
+}
+
+/* Full-width comparison architecture */
+
+@media (min-width: 641px) {
+
+    .compare {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .compare th:first-child {
+        width: 25%;
+    }
+
+    .compare th:nth-child(2),
+    .compare th:nth-child(3) {
+        width: 37.5%;
+    }
+
+    .compare th,
+    .compare td {
+        overflow-wrap: anywhere;
+    }
+}
+
+.compare th {
+    font-family: var(--signature-heading);
+    font-size: .8rem;
+    font-weight: 650;
+    letter-spacing: .045em;
+}
+
+.compare td {
+    line-height: 1.65;
+}
+
+.compare td.good {
+    background:
+        linear-gradient(
+            90deg,
+            #dc263608,
+            #dc263612
+        );
+}
+
+.compare th:last-child {
+    color: #ff8b94;
+}
+
+/* Deliberate section rhythm */
+
+.signature-home section {
+    padding: clamp(56px, 6vw, 94px) 0;
+}
+
+.signature-home .sec-head {
+    margin-bottom: 36px;
+}
+
+.signature-home .grid-2 {
+    align-items: stretch;
+}
+
+.signature-home .grid-2 > .card {
+    height: 100%;
+}
+
+.signature-home .faq-list {
+    max-width: 940px;
+    gap: 12px;
+}
+
+.signature-home .faq-item summary {
+    padding: 20px 24px;
+    line-height: 1.5;
+}
+
+.signature-home .faq-item p {
+    line-height: 1.8;
+}
+
+.cta-banner h2 {
+    line-height: 1.25;
+}
+
+/* Compact navigation and mobile alignment */
+
+@media (max-width: 640px) {
+
+    html {
+        scroll-padding-top: 145px;
+    }
+
+    .nav {
+        height: auto;
+        padding: 12px 0;
+    }
+
+    .logo-txt {
+        font-size: .95rem;
+    }
+
+    .signature-home section {
+        padding: 48px 0;
+    }
+
+    .signature-home .faq-item summary {
+        padding: 16px;
+        font-size: .95rem;
+    }
+
+    .signature-home .faq-item p {
+        padding: 14px 16px 18px;
+    }
+
+    .compare td:first-child {
+        font-family: var(--signature-heading);
+    }
+
+    .signature-home .trust-note {
+        max-width: 340px;
+        line-height: 1.7;
+    }
+}
+
+/* END FRINGELINE SPATIAL PRECISION V1 */
+
+
+/* ==================================================
+   FRINGELINE SYSTEMS V2
+   Dedicated engineering specification experience
+   ================================================== */
+
+.signature-systems .wrap {
+    max-width: 1240px;
+}
+
+.signature-systems .page-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 76px 0 64px;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 30%,
+            #7d162530,
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #1c1c23,
+            #09090c 65%
+        );
+}
+
+.signature-systems .page-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 79px,
+            #ffffff06 79px 80px
+        );
+}
+
+.signature-systems .page-title {
+    font-family: system-ui, sans-serif;
+    font-weight: 650;
+    letter-spacing: -.04em;
+    line-height: 1.15;
+    font-size: clamp(2rem, 4.5vw, 3.8rem);
+}
+
+.signature-systems .page-hero p {
+    max-width: 690px;
+    color: #b6b6c0;
+}
+
+/* Three independently engineered modules */
+
+.signature-systems section div:has(> .card) {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+    align-items: stretch;
+}
+
+.signature-systems .card {
+    display: flex;
+    flex-direction: column;
+
+    padding: 26px;
+    min-width: 0;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            150deg,
+            #25252d,
+            #131318 40%,
+            #09090c
+        ) padding-box,
+        linear-gradient(
+            145deg,
+            #777780,
+            #303037 25%,
+            #76232e 100%
+        ) border-box;
+
+    border: 1px solid transparent;
+
+    box-shadow:
+        inset 0 1px 0 #ffffff18,
+        0 18px 40px #00000070;
+}
+
+.signature-systems .card h3 {
+    font-family: system-ui, sans-serif;
+    font-size: 1.45rem;
+    font-weight: 650;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+}
+
+.system-illustration {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    margin-bottom: 26px;
+    border: 1px solid #ffffff0d;
+    border-radius: 8px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 50%,
+            #48151f,
+            transparent 75%
+        ),
+        #0a0a0e;
+
+    box-shadow:
+        inset 0 3px 12px #00000070;
+}
+
+.system-illustration svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+.signature-systems .card ul {
+    list-style: none;
+    margin: 14px 0 26px;
+    padding: 0;
+}
+
+.signature-systems .card li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 12px;
+    color: #c3c3cc;
+    font-size: .94rem;
+    line-height: 1.65;
+}
+
+.signature-systems .card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .65em;
+
+    width: 5px;
+    height: 5px;
+    background: #f54b59;
+    transform: rotate(45deg);
+}
+
+.signature-systems .card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+    width: auto;
+    max-width: 100%;
+    padding: 13px 20px;
+}
+
+/* Responsive engineering modules */
+
+@media (max-width: 1000px) {
+
+    .signature-systems section div:has(> .card) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .system-illustration {
+        max-width: 480px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .signature-systems .page-hero {
+        padding: 44px 0;
+    }
+
+    .signature-systems section {
+        padding: 42px 0;
+    }
+
+    .signature-systems .card {
+        padding: 22px;
+    }
+
+    .signature-systems .card .btn {
+        align-self: stretch;
+        width: 100%;
+    }
+}
+
+/* END FRINGELINE SYSTEMS V2 */
+
+
+/* ==================================================
+   FRINGELINE MANAGED GROWTH V2
+   Regional acquisition architecture
+   ================================================== */
+
+.signature-growth .wrap {
+    max-width: 1240px;
+}
+
+.signature-growth .page-hero {
+    padding: 60px 0;
+
+    background:
+        radial-gradient(
+            ellipse at 80% 45%,
+            #60172145,
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #1d1d25,
+            #09090c 65%
+        );
+}
+
+.signature-growth .page-hero .wrap {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1fr);
+
+    align-items: center;
+    gap: 40px;
+}
+
+.signature-growth .page-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.12;
+    margin-bottom: 24px;
+}
+
+.signature-growth .page-hero p {
+    line-height: 1.8;
+}
+
+/* Regional visibility instrument */
+
+.growth-network {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #53535e;
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            150deg,
+            #202027,
+            #08080b 45%,
+            #121217
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff20,
+        0 24px 55px #00000080;
+}
+
+.growth-network-header,
+.growth-network-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 18px;
+
+    font: .62rem ui-monospace, monospace;
+    letter-spacing: .1em;
+    color: #b4b4be;
+
+    background:
+        linear-gradient(
+            180deg,
+            #25252d,
+            #131318
+        );
+}
+
+.growth-network-header {
+    border-bottom: 1px solid #ffffff12;
+}
+
+.growth-network-header span:first-child {
+    color: #ff8994;
+}
+
+.growth-network-footer {
+    border-top: 1px solid #ffffff12;
+}
+
+.growth-network svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: system-ui, sans-serif;
+}
+
+/* Service module illustrations */
+
+.signature-growth .grid-2 {
+    align-items: stretch;
+}
+
+.signature-growth .card {
+    padding: 28px;
+    min-width: 0;
+
+    background:
+        linear-gradient(
+            145deg,
+            #25252d,
+            #141419 40%,
+            #0a0a0d
+        ) padding-box,
+        linear-gradient(
+            145deg,
+            #73737e,
+            #303037 35%,
+            #77252f
+        ) border-box;
+
+    border: 1px solid transparent;
+
+    box-shadow:
+        inset 0 1px 0 #ffffff18,
+        0 18px 40px #00000065;
+}
+
+.growth-illustration {
+    overflow: hidden;
+    border: 1px solid #ffffff12;
+    border-radius: 8px;
+    margin-bottom: 26px;
+
+    background:
+        radial-gradient(
+            ellipse,
+            #511722,
+            transparent 75%
+        ),
+        #0a0a0e;
+
+    box-shadow:
+        inset 0 4px 12px #00000060;
+}
+
+.growth-illustration svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+}
+
+.signature-growth .card h3 {
+    font-size: 1.55rem;
+    line-height: 1.25;
+}
+
+.signature-growth .card p {
+    line-height: 1.8;
+}
+
+.signature-growth .card > div:last-child {
+    padding-top: 18px;
+    border-top: 1px solid #ffffff12;
+}
+
+/* Continuous execution sequence */
+
+.growth-sequence {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 1px;
+    overflow: hidden;
+
+    border: 1px solid #44444e;
+    border-radius: 12px;
+    background: #44444e;
+
+    box-shadow: 0 20px 45px #00000070;
+}
+
+.growth-sequence article {
+    position: relative;
+    padding: 30px 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #23232b,
+            #101014
+        );
+}
+
+.growth-number {
+    display: block;
+    font: 500 2.2rem ui-monospace, monospace;
+    color: #ff6777;
+    letter-spacing: -.06em;
+    margin-bottom: 20px;
+}
+
+.growth-sequence h3 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.growth-sequence p {
+    color: var(--muted);
+    font-size: .92rem;
+    line-height: 1.7;
+}
+
+.growth-sequence article::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 24px;
+    right: 24px;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #dc2636,
+            transparent
+        );
+}
+
+/* Final conversion chamber */
+
+.signature-growth .cta-banner {
+    padding: 44px;
+
+    background:
+        radial-gradient(
+            ellipse at 90% 50%,
+            #76182445,
+            transparent 60%
+        ),
+        linear-gradient(
+            145deg,
+            #24242b,
+            #101014
+        );
+
+    border-color: #71313b;
+}
+
+/* Responsive adaptation */
+
+@media (max-width: 900px) {
+
+    .signature-growth .page-hero .wrap {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .growth-network {
+        max-width: 720px;
+        width: 100%;
+    }
+
+    .growth-sequence {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .signature-growth .page-hero {
+        padding: 42px 0;
+    }
+
+    .signature-growth section {
+        padding: 44px 0;
+    }
+
+    .signature-growth .card,
+    .signature-growth .cta-banner {
+        padding: 22px;
+    }
+
+    .growth-sequence {
+        grid-template-columns: 1fr;
+    }
+
+    .growth-network-header,
+    .growth-network-footer {
+        padding: 12px;
+        font-size: .55rem;
+    }
+
+    .signature-growth .cta-banner .btn {
+        width: 100%;
+    }
+}
+
+/* END FRINGELINE MANAGED GROWTH V2 */
+
+
+/* ==================================================
+   FRINGELINE DEPLOYMENT V2
+   Precision commercial intake interface
+   ================================================== */
+
+.signature-deploy .wrap {
+    max-width: 1240px;
+}
+
+.signature-deploy .page-hero {
+    padding: 58px 0 48px;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 40%,
+            #65162235,
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #1e1e25,
+            #09090c 65%
+        );
+}
+
+.signature-deploy .page-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+}
+
+.signature-deploy .page-hero p {
+    line-height: 1.8;
+}
+
+.signature-deploy section {
+    padding: 54px 0 76px;
+}
+
+/* Project workspace */
+
+.deployment-workspace {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+.signature-deploy .intake-box,
+.intake-briefing {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    padding: 34px;
+
+    border: 1px solid #45454e;
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #222229,
+            #121217 40%,
+            #0a0a0e
+        );
+
+    box-shadow:
+        inset 0 1px 0 #ffffff16,
+        0 24px 55px #00000070;
+}
+
+.signature-deploy .intake-box {
+    border-color: #663039;
+}
+
+.intake-heading,
+.briefing-heading {
+    padding-bottom: 24px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.intake-heading h2,
+.briefing-heading h2 {
+    font-size: 1.65rem;
+    font-weight: 650;
+    letter-spacing: -.035em;
+    line-height: 1.25;
+}
+
+.intake-heading p {
+    color: var(--muted);
+    font-size: .92rem;
+    margin-top: 10px;
+}
+
+/* Recessed precision controls */
+
+.signature-deploy .form-grid {
+    gap: 24px;
+}
+
+.signature-deploy label {
+    color: #d2d2db;
+    font-size: .75rem;
+    letter-spacing: .085em;
+    margin-bottom: 10px;
+}
+
+.signature-deploy input:not([type="hidden"]),
+.signature-deploy select,
+.signature-deploy textarea {
+    min-height: 52px;
+    border-color: #3b3b45;
+    border-radius: 7px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #08080b,
+            #111116
+        );
+
+    box-shadow:
+        inset 0 3px 9px #00000065;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.signature-deploy input::placeholder,
+.signature-deploy textarea::placeholder {
+    color: #9696a3;
+    opacity: 1;
+}
+
+.signature-deploy textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.signature-deploy select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+.signature-deploy input:focus,
+.signature-deploy select:focus,
+.signature-deploy textarea:focus {
+    border-color: #ef5262;
+    outline: 2px solid #ef5262;
+    outline-offset: 2px;
+    box-shadow: 0 0 18px #dc263615;
+}
+
+.signature-deploy button[type="submit"] {
+    min-height: 56px;
+    font-size: 1rem;
+}
+
+.intake-privacy {
+    color: #a5a5b0;
+    font-size: .78rem;
+    line-height: 1.65;
+    text-align: center;
+}
+
+/* Deployment briefing sequence */
+
+.briefing-sequence {
+    display: grid;
+    gap: 26px;
+}
+
+.briefing-sequence article {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 16px;
+    position: relative;
+}
+
+.briefing-number {
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+
+    color: #ff8994;
+    font: 600 .85rem ui-monospace, monospace;
+
+    background:
+        linear-gradient(
+            145deg,
+            #441b25,
+            #1c1017
+        );
+
+    border: 1px solid #8d3441;
+    box-shadow: inset 0 1px 0 #ffffff15;
+}
+
+.briefing-sequence article:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 50px;
+    bottom: -18px;
+    width: 1px;
+
+    background:
+        linear-gradient(
+            #c92b3b,
+            #c92b3b15
+        );
+}
+
+.briefing-sequence h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+    font-weight: 650;
+    margin-bottom: 7px;
+}
+
+.briefing-sequence p {
+    color: var(--muted);
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+/* Commercial reference matrix */
+
+.briefing-terms {
+    margin-top: 32px;
+    overflow: hidden;
+    border: 1px solid #393943;
+    border-radius: 9px;
+    background: #0a0a0e;
+}
+
+.briefing-terms > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px 20px;
+}
+
+.briefing-terms > div + div {
+    border-top: 1px solid #393943;
+}
+
+.briefing-terms span {
+    color: var(--muted);
+    font-size: .8rem;
+}
+
+.briefing-terms strong {
+    font-size: 1.3rem;
+    letter-spacing: -.025em;
+    color: #f0f0f5;
+}
+
+.briefing-note {
+    padding-top: 22px;
+    color: #ff8994;
+    font-size: .8rem;
+    line-height: 1.8;
+}
+
+/* Responsive intake architecture */
+
+@media (max-width: 900px) {
+
+    .deployment-workspace {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .signature-deploy {
+        padding-bottom: 0;
+    }
+
+    .signature-deploy .page-hero {
+        padding: 40px 0;
+    }
+
+    .signature-deploy section {
+        padding: 30px 0 48px;
+    }
+
+    .signature-deploy .intake-box,
+    .intake-briefing {
+        padding: 22px;
+    }
+
+    .signature-deploy input,
+    .signature-deploy select,
+    .signature-deploy textarea {
+        font-size: 16px;
+    }
+
+    .signature-deploy .form-grid {
+        gap: 20px;
+    }
+
+    .intake-heading h2,
+    .briefing-heading h2 {
+        font-size: 1.4rem;
+    }
+}
+
+/* END FRINGELINE DEPLOYMENT V2 */
+
+
+/* ==================================================
+   FRINGELINE SOLAR EDGE V1
+   Contour-localized specular ignition
+   ================================================== */
+
+/* Retire the previous broad logo aura. */
+
+.signature-home .flagship-emblem::before,
+.signature-home .flagship-emblem::after {
+    display: none;
+    animation: none !important;
+}
+
+.signature-home .flagship-emblem img {
+    animation: none !important;
+
+    filter:
+        drop-shadow(0 12px 20px #00000070);
+}
+
+/* Reduce environmental red saturation.
+   Keep the architectural horizon. */
+
+.signature-home .hero-flagship {
+    background:
+        radial-gradient(
+            ellipse at 50% 30%,
+            #1b1015,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 10% 0%,
+            #24242a,
+            transparent 42%
+        ),
+        linear-gradient(
+            165deg,
+            #101014,
+            #060608 60%,
+            #100a0e
+        );
+}
+
+.signature-home .optical-spotlight {
+    opacity: .25;
+}
+
+.signature-home .horizon-architecture {
+    opacity: .65;
+}
+
+/* Overlay aligned to the original image. */
+
+.solar-edge-optics {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+    overflow: visible;
+
+    transform-origin: center center;
+    transition: transform .3s ease-out;
+}
+
+.solar-burst {
+    opacity: 0;
+    stroke-dasharray: .18 1.1;
+    stroke-dashoffset: .18;
+}
+
+.solar-burst-one {
+    stroke-width: 2;
+    --solar-intensity: .65;
+
+    filter:
+        drop-shadow(0 0 2px #ff5735);
+}
+
+.solar-burst-two {
+    stroke-width: 2.6;
+    --solar-intensity: .85;
+
+    filter:
+        drop-shadow(0 0 3px #ff693b);
+}
+
+.solar-burst-three {
+    stroke-width: 3.2;
+    --solar-intensity: 1;
+
+    filter:
+        drop-shadow(0 0 3px #ffb35a)
+        drop-shadow(0 0 5px #ff4935);
+}
+
+/* A narrow specular highlight traverses the arc. */
+
+@keyframes solar-edge-travel {
+
+    0% {
+        opacity: 0;
+        stroke-dashoffset: .18;
+    }
+
+    15% {
+        opacity: var(--solar-intensity);
+    }
+
+    80% {
+        opacity: var(--solar-intensity);
+    }
+
+    100% {
+        opacity: 0;
+        stroke-dashoffset: -1.02;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .solar-burst-one {
+        animation:
+            solar-edge-travel .9s ease-in-out .2s 1;
+    }
+
+    .solar-burst-two {
+        animation:
+            solar-edge-travel .9s ease-in-out 1.15s 1;
+    }
+
+    .solar-burst-three {
+        animation:
+            solar-edge-travel 1.05s ease-in-out 2.1s 1;
+    }
+}
+
+/* Synchronize the overlay with existing emblem optics. */
+
+@media (hover: hover) and (pointer: fine)
+       and (prefers-reduced-motion: no-preference) {
+
+    .solar-edge-optics {
+        transform:
+            perspective(1400px)
+            rotateY(var(--emblem-ry, 0deg))
+            rotateX(var(--emblem-rx, 0deg));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .solar-edge-optics {
+        display: none;
+    }
+}
+
+/* END FRINGELINE SOLAR EDGE V1 */
+
+
+/* ==================================================
+   FRINGELINE SOLAR RAIL GLIMMERS V1
+   Horizontal sunrise rail sweeps
+   ================================================== */
+
+.solar-rail-glimmer {
+    opacity: 0;
+    stroke-width: 2.4;
+    stroke-dasharray: .18 1.08;
+    stroke-dashoffset: .18;
+
+    filter:
+        drop-shadow(0 0 2px #ff6a3d)
+        drop-shadow(0 0 5px #ff3f33);
+}
+
+/* Three clean passes with slight dead space between each.
+   This keeps it cinematic instead of looking busy. */
+
+@keyframes solar-rail-cycle {
+
+    0%, 5% {
+        opacity: 0;
+        stroke-dashoffset: .18;
+    }
+
+    9%, 18% {
+        opacity: .92;
+    }
+
+    27% {
+        opacity: 0;
+        stroke-dashoffset: -1.02;
+    }
+
+    28%, 37% {
+        opacity: 0;
+        stroke-dashoffset: .18;
+    }
+
+    41%, 50% {
+        opacity: .92;
+    }
+
+    59% {
+        opacity: 0;
+        stroke-dashoffset: -1.02;
+    }
+
+    60%, 69% {
+        opacity: 0;
+        stroke-dashoffset: .18;
+    }
+
+    74%, 85% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        stroke-dashoffset: -1.02;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .solar-rail-left,
+    .solar-rail-right {
+        animation: solar-rail-cycle 3.2s ease-in-out .18s 1 both;
+    }
+
+    /* Slight asymmetry makes it feel less synthetic */
+    .solar-rail-right {
+        animation-delay: .26s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .solar-rail-glimmer {
+        display: none;
+    }
+}
+
+/* END FRINGELINE SOLAR RAIL GLIMMERS V1 */
+
+/* FRINGELINE PRECISION OPTICS CORRECTION */
+
+.signature-home .flagship-reflection {
+    display: none !important;
+    animation: none !important;
+}
+
+.signature-home .solar-rail-glimmer {
+    display: none !important;
+}
+
+.signature-home .solar-edge-optics {
+    background: none !important;
+    fill: none !important;
+}
+
+
+
+/* FLS STANDALONE OPTICS V6 BEGIN */
+
+.signature-home .flagship-reflection,
+.signature-home .flagship-emblem::before,
+.signature-home .flagship-emblem::after {
+    display: none !important;
+    animation: none !important;
+}
+
+.signature-home .flagship-emblem {
+    position: relative;
+    isolation: isolate;
+    padding: 0;
+    transform-origin: center;
+    transition: transform .3s ease-out;
+}
+
+.signature-home .flagship-emblem img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    animation: none !important;
+    transform: none !important;
+    filter: none !important;
+
+    mask-image:
+        linear-gradient(
+            to right,
+            transparent,
+            black 4%,
+            black 96%,
+            transparent
+        ),
+        linear-gradient(
+            to bottom,
+            transparent,
+            black 9%,
+            black 91%,
+            transparent
+        );
+
+    mask-composite: intersect;
+}
+
+.signature-home .flagship-emblem .fls-optical-engine {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+
+    pointer-events: none;
+    overflow: hidden;
+    background: transparent !important;
+    transform: none !important;
+    animation: none !important;
+    filter: none !important;
+}
+
+/* Move artwork and lights together. */
+
+@media (hover: hover) and (pointer: fine)
+       and (prefers-reduced-motion: no-preference) {
+
+    .signature-home .flagship-emblem {
+        transform:
+            perspective(1400px)
+            rotateY(var(--emblem-ry, 0deg))
+            rotateX(var(--emblem-rx, 0deg));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .signature-home .flagship-emblem .fls-optical-engine {
+        display: none !important;
+    }
+}
+
+/* FLS STANDALONE OPTICS V6 END */
