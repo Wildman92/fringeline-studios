@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mythos Nexus — Private AI Knowledge Systems | Fringeline Studios</title>
+  <meta name="description" content="Mythos Nexus by Fringeline Studios. Private AI knowledge infrastructure for searchable records, semantic retrieval, and connected organizational intelligence.">
+  <link rel="stylesheet" href="style.css?v=6">
+  <style>
+    .nexus-page {
+      --nx-cyan: #67e8f9;
+      --nx-blue: #0891b2;
+      --nx-border: rgba(103,232,249,.19);
+      background: #070b11;
+      color: #f4f4f6;
+    }
+    .nexus-page .nx-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 115px 0 100px;
+      background:
+        radial-gradient(ellipse at 78% 35%,rgba(8,145,178,.19),transparent 48%),
+        radial-gradient(ellipse at 8% 70%,rgba(220,38,38,.12),transparent 45%),
+        #070b11;
+      border-bottom: 1px solid var(--nx-border);
+    }
+    .nx-eyebrow {
+      display: inline-block;
+      color: var(--nx-cyan);
+      font-size: .77rem;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .nx-hero h1 {
+      max-width: 850px;
+      font-size: clamp(2.8rem,6vw,5.5rem);
+      line-height: 1.06;
+      letter-spacing: -.055em;
+      margin: 0 0 26px;
+    }
+    .nx-gradient {
+      background: linear-gradient(100deg,#fff 10%,#67e8f9 78%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .nx-lead {
+      max-width: 660px;
+      font-size: clamp(1.05rem,2vw,1.25rem);
+      line-height: 1.8;
+      color: #aab8c6;
+    }
+    .nx-actions {display:flex;flex-wrap:wrap;gap:14px;margin-top:35px}
+    .nx-primary {
+      background:var(--nx-cyan);
+      border-color:var(--nx-cyan);
+      color:#06131a;
+    }
+    .nx-primary:hover {
+      background:#a5f3fc;
+      border-color:#a5f3fc;
+      color:#06131a;
+      box-shadow:0 0 30px rgba(103,232,249,.2);
+    }
+    .nx-section {padding:90px 0;border-bottom:1px solid var(--nx-border)}
+    .nx-section h2 {font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;max-width:800px}
+    .nx-section-intro {max-width:690px;color:#aab8c6;line-height:1.8;margin:20px 0 36px}
+    .nx-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .nx-card {
+      padding:30px;
+      background:linear-gradient(145deg,#101a25,#0a1018);
+      border:1px solid var(--nx-border);
+      border-radius:12px;
+    }
+    .nx-card h3 {font-size:1.25rem;margin:0 0 12px}
+    .nx-card p {color:#aab8c6;line-height:1.7;margin:0}
+    .nx-number {color:var(--nx-cyan);font-size:.78rem;letter-spacing:.12em;margin-bottom:20px}
+    .nx-diagram {
+      display:grid;
+      grid-template-columns:1fr auto 1fr auto 1fr;
+      gap:12px;
+      align-items:center;
+      margin-top:35px;
+    }
+    .nx-node {
+      min-height:125px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:22px;
+      border:1px solid var(--nx-border);
+      border-radius:10px;
+      background:rgba(12,26,37,.9);
+      font-weight:600;
+    }
+    .nx-arrow {color:var(--nx-cyan);font-size:1.5rem}
+    .nx-callout {
+      background:linear-gradient(110deg,rgba(220,38,38,.08),rgba(8,145,178,.13));
+      border:1px solid var(--nx-border);
+      border-radius:16px;
+      padding:45px;
+    }
+    .nx-callout p {color:#aab8c6;max-width:650px;line-height:1.8}
+    .nexus-page footer {background:#070b11}
+    @media(max-width:760px) {
+      .nexus-page .nx-hero {padding:75px 0}
+      .nx-section {padding:65px 0}
+      .nx-grid {grid-template-columns:1fr}
+      .nx-diagram {grid-template-columns:1fr;gap:8px}
+      .nx-arrow {transform:rotate(90deg);text-align:center}
+      .nx-callout {padding:28px}
+    }
+
+
+
+/* NEXUS REFERENCE FINISH V10 — genuine artwork shading + live SVG motion */
+:root { color-scheme: dark; }
+.nexus-page {background:#040c18;color:#effaff;}
+.nexus-page .nx6-header {position:relative;z-index:10;background:#020b17;border-bottom:0;}
+.nexus-page .nx6-navigation {display:flex;align-items:center;justify-content:space-between;gap:18px;
+  min-height:86px;max-width:1120px;margin:0 auto;}
+.nexus-page .nx6-brand {display:inline-flex;align-items:center;gap:16px;color:#f4fcff;
+  font-size:13px;letter-spacing:.27em;font-weight:750;text-decoration:none;white-space:nowrap;}
+.nexus-page .nx6-brand-mark {width:46px;height:27px;flex:none;color:#35e3ff;
+  filter:drop-shadow(0 0 6px rgba(29,221,255,.56));}
+.nexus-page .nx6-navlinks {display:flex;align-items:center;gap:clamp(15px,2.5vw,35px);}
+.nexus-page .nx6-navlinks a {color:#dfe8f0;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap;}
+.nexus-page .nx6-navlinks a:hover,.nexus-page .nx6-navlinks a:focus-visible {color:#75ecff;}
+.nexus-page .nx6-navlinks .nx6-nav-cta {color:#b7faff;border:1px solid #35e6ff;
+  border-radius:9px;padding:11px 15px;box-shadow:inset 0 0 12px rgba(0,191,255,.06);}
+.nexus-page .nx6-navlinks .nx6-nav-cta:hover {background:rgba(31,223,255,.10);color:#fff;}
+.nexus-page .nx-hero.nx6-hero {position:relative;overflow:hidden;padding:25px 0 68px;
+  border-bottom:1px solid rgba(60,192,235,.10);
+  background:
+    radial-gradient(ellipse 35% 58% at -5% 86%,rgba(111,28,34,.29),transparent 95%),
+    radial-gradient(ellipse 47% 51% at 95% 23%,rgba(0,76,124,.17),transparent 93%),
+    linear-gradient(110deg,#020915 0%,#041325 51%,#020914 100%);}
+.nexus-page .nx6-wrap {max-width:1120px;margin:0 auto;position:relative;z-index:1;}
+.nexus-page .nx6-intro {position:relative;z-index:2;}
+.nexus-page .nx6-intro h1 {max-width:970px;margin:0 0 14px;
+  font-size:clamp(2.3rem,3.7vw,3.1rem);line-height:1.04;font-weight:780;
+  letter-spacing:-.047em;color:#f5fbff;}
+.nexus-page .nx6-intro h1 span {display:block;color:#a0f4ff;
+  background:linear-gradient(100deg,#b2f6ff 0%,#80dce9 61%,#58c8e8 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.nexus-page .nx6-intro p {max-width:700px;margin:0;color:#e0e8f0;
+  font-size:clamp(1rem,1.6vw,1.11rem);line-height:1.57;letter-spacing:-.01em;}
+.nexus-page .nx6-actions {display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin-top:24px;}
+.nexus-page .nx6-actions a {display:inline-flex;align-items:center;justify-content:center;
+  border-radius:8px;padding:14px 23px;min-height:47px;box-sizing:border-box;
+  font-size:14px;line-height:1.2;font-weight:700;letter-spacing:0;text-decoration:none;
+  transition:transform .2s,box-shadow .2s;}
+.nexus-page .nx6-action-main {color:#032031;border:1px solid #a2ffff;
+  background:linear-gradient(105deg,#91f5ff,#c3ffff);
+  box-shadow:0 0 0 1px rgba(82,235,255,.22),0 0 18px rgba(0,210,255,.43),0 0 36px rgba(0,160,255,.16);}
+.nexus-page .nx6-action-main span {margin-left:10px;font-size:18px;}
+.nexus-page .nx6-action-secondary {color:#f6fbff;border:1px solid rgba(155,193,214,.48);
+  background:rgba(3,13,28,.35);}
+.nexus-page .nx6-actions a:hover {transform:translateY(-2px);}
+.nexus-page .nx6-actions a:focus-visible {outline:2px solid #fff;outline-offset:4px;}
+/* The approved artwork IS the optical material. No duplicate bevel/glow layers. */
+.nexus-page .nx10-device {position:relative;isolation:isolate;
+  width:min(100%,1100px);margin:19px auto 0;aspect-ratio:1100/532;}
+.nexus-page .nx10-glass {display:block;width:100%;height:auto;aspect-ratio:1100/532;
+  object-fit:fill;user-select:none;pointer-events:none;}
+.nexus-page .nx10-motion {position:absolute;inset:0;width:100%;height:100%;
+  overflow:hidden;pointer-events:none;}
+.nexus-page .nx10-reduced-orbs {display:none;}
+.nexus-page .nx-section {background:#050e1b;border-color:rgba(59,205,245,.13);}
+.nexus-page .nx-card {background:linear-gradient(155deg,#071e31,#07111e);
+  border:1px solid rgba(70,204,238,.17);}
+.nexus-page .nx-diagram,.nexus-page .nx-node {border-color:rgba(85,224,253,.20);}
+@media(max-width:1040px) {
+  .nexus-page .nx6-navigation {min-height:77px;}
+  .nexus-page .nx6-navlinks {gap:15px;}
+  .nexus-page .nx6-navlinks a {font-size:12px;}
+}
+@media(max-width:760px) {
+  .nexus-page .nx6-navigation {min-height:70px;flex-wrap:wrap;padding-top:15px;padding-bottom:13px;gap:11px;}
+  .nexus-page .nx6-brand {font-size:12px;}
+  .nexus-page .nx6-navlinks {width:100%;overflow-x:auto;white-space:nowrap;padding:2px 0 4px;gap:17px;}
+  .nexus-page .nx6-navlinks a {font-size:11px;}
+  .nexus-page .nx6-navlinks .nx6-nav-cta {display:none;}
+  .nexus-page .nx-hero.nx6-hero {padding:27px 0 55px;}
+  .nexus-page .nx6-intro h1 {font-size:clamp(2.1rem,7.4vw,3rem);}
+  .nexus-page .nx6-intro p {font-size:.96rem;}
+  .nexus-page .nx6-actions {gap:10px;}
+  .nexus-page .nx6-actions a {padding:13px 14px;font-size:12px;}
+  .nexus-page .nx10-device {margin-top:25px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .nexus-page .nx10-orbs {display:none;}
+  .nexus-page .nx10-reduced-orbs {display:block;}
+  .nexus-page .nx6-actions a {transition:none;}
+}
+
+
+
+/* NEXUS SECTION TWO / DISCONNECTED KNOWLEDGE V1 — scoped, no hero changes */
+.nexus-page .nx2-section {position:relative;isolation:isolate;overflow:hidden;
+  padding:112px 0 91px;border-top:1px solid rgba(98,213,250,.09);
+  background:radial-gradient(ellipse 44% 60% at 88% 35%,rgba(5,56,85,.23),transparent 95%),
+    linear-gradient(180deg,#040c17 0%,#06111f 52%,#050e19 100%);}
+.nexus-page .nx2-section::before {content:"";position:absolute;top:0;left:50%;width:72%;height:1px;
+  transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(91,223,247,.32),transparent);pointer-events:none;}
+.nexus-page .nx2-layout {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  align-items:center;column-gap:clamp(42px,6.2vw,86px);}
+.nexus-page .nx2-story {min-width:0;}
+.nexus-page .nx2-eyebrow {display:flex;align-items:center;gap:13px;margin:0 0 20px;
+  font-size:11px;letter-spacing:.25em;font-weight:750;color:#6de0f2;}
+.nexus-page .nx2-rule {display:inline-block;width:30px;height:1px;background:#4edbf7;box-shadow:0 0 9px rgba(40,225,255,.6);}
+.nexus-page .nx2-story h2 {font-size:clamp(2.3rem,3.5vw,3.85rem);font-weight:760;line-height:1.12;
+  letter-spacing:-.048em;color:#f0f9ff;max-width:630px;margin:0 0 23px;}
+.nexus-page .nx2-story h2 span {display:block;color:#7bdaef;}
+.nexus-page .nx2-deck {font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.78;color:#9eb4c7;
+  max-width:560px;margin:0 0 34px;}
+.nexus-page .nx2-points {border-top:1px solid rgba(123,203,231,.15);}
+.nexus-page .nx2-point {display:grid;grid-template-columns:45px minmax(0,1fr);gap:12px;
+  padding:19px 0;border-bottom:1px solid rgba(123,203,231,.13);}
+.nexus-page .nx2-index {font-size:11px;font-weight:800;letter-spacing:.13em;color:#55cbdf;margin-top:6px;}
+.nexus-page .nx2-point h3 {font-size:16px;letter-spacing:-.01em;font-weight:720;line-height:1.25;color:#eaf7fc;margin:0 0 7px;}
+.nexus-page .nx2-point p {font-size:14px;color:#93a9bb;line-height:1.62;margin:0;}
+.nexus-page .nx2-showcase {min-width:0;}
+.nexus-page .nx2-device {position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(87,202,238,.32);
+  border-radius:22px;background:linear-gradient(150deg,#0a2136,#071324 62%,#0b1b2a);
+  box-shadow:inset 0 1px 0 rgba(158,233,255,.17),inset 0 0 55px rgba(4,41,68,.18),
+   0 25px 65px rgba(0,0,0,.35),0 0 30px rgba(18,157,202,.08);}
+.nexus-page .nx2-device::before {content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
+  border-radius:inherit;background:linear-gradient(145deg,rgba(116,221,255,.095),transparent 36%,transparent 68%,rgba(249,188,100,.025));}
+.nexus-page .nx2-device-top,.nexus-page .nx2-device-bottom {position:relative;z-index:4;display:flex;align-items:center;
+  justify-content:space-between;gap:10px;padding:22px 24px;font-size:10px;letter-spacing:.16em;font-weight:750;color:#8fb2c6;}
+.nexus-page .nx2-device-top {justify-content:flex-start;border-bottom:1px solid rgba(101,195,227,.10);}
+.nexus-page .nx2-status-dot {width:7px;height:7px;border-radius:50%;background:#6bd9f1;
+  box-shadow:0 0 10px rgba(48,219,255,.57);}
+.nexus-page .nx2-device-tag {margin-left:auto;font-size:9px;letter-spacing:.13em;color:#697e91;}
+.nexus-page .nx2-field {height:390px;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 40% 36% at 50% 49%,rgba(22,82,112,.19),transparent 95%),
+  linear-gradient(90deg,transparent 49.8%,rgba(85,171,201,.035) 50%,transparent 50.2%);}
+.nexus-page .nx2-field::before {content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(100,190,220,.035) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(100,190,220,.035) 1px,transparent 1px);
+  background-size:32px 32px;mask-image:radial-gradient(ellipse,black 5%,transparent 84%);}
+.nexus-page .nx2-links {position:absolute;inset:0;height:100%;width:100%;pointer-events:none;}
+.nexus-page .nx2-links path {fill:none;stroke:url(#nx2-fade);stroke-width:1.4;stroke-dasharray:3 6;}
+.nexus-page .nx2-links .nx2-dash {stroke:#ecb66a;stroke-opacity:.55;stroke-width:2;stroke-dasharray:none;}
+.nexus-page .nx2-node {position:absolute;box-sizing:border-box;width:36%;max-width:178px;min-width:118px;min-height:98px;
+  padding:15px 15px 13px;border-radius:12px;border:1px solid rgba(100,180,208,.22);
+  background:linear-gradient(145deg,rgba(17,54,77,.94),rgba(6,21,37,.97));
+  box-shadow:inset 0 1px 0 rgba(139,218,246,.1),0 15px 24px rgba(0,0,0,.24);}
+.nexus-page .nx2-node-a {left:5%;top:9%;}
+.nexus-page .nx2-node-b {right:5%;top:10%;}
+.nexus-page .nx2-node-c {left:5%;bottom:8%;}
+.nexus-page .nx2-node-d {right:5%;bottom:9%;}
+.nexus-page .nx2-node-top {display:block;margin-bottom:8px;color:#5b93a9;font-size:9px;letter-spacing:.14em;font-weight:740;}
+.nexus-page .nx2-node strong {display:block;color:#caedf7;font-size:14px;font-weight:650;white-space:nowrap;}
+.nexus-page .nx2-node-lines {display:block;width:57%;height:2px;margin-top:13px;
+  background:linear-gradient(90deg,rgba(89,186,211,.65),transparent);}
+.nexus-page .nx2-void {position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:127px;height:127px;border-radius:50%;display:flex;justify-content:center;align-items:center;
+  background:radial-gradient(circle,#07111f 12%,#0a1a2d 70%,#0d3043 100%);
+  border:1px solid rgba(114,204,228,.18);box-shadow:0 0 0 10px rgba(59,162,203,.028),0 0 35px rgba(15,67,99,.32);}
+.nexus-page .nx2-void-ring {position:absolute;inset:12px;border:1px dashed rgba(86,191,215,.28);border-radius:50%;}
+.nexus-page .nx2-void-text {text-align:center;color:#ceeaf1;letter-spacing:.19em;font-weight:800;
+  font-size:10px;line-height:1.7;text-shadow:0 0 12px rgba(78,218,247,.22);}
+.nexus-page .nx2-device-bottom {border-top:1px solid rgba(101,195,227,.10);font-size:9px;color:#7599ae;}
+.nexus-page .nx2-amber {color:#d5a86f;}
+.nexus-page .nx2-outro {display:flex;gap:22px;align-items:center;margin-top:72px;
+  padding-top:25px;border-top:1px solid rgba(106,183,210,.13);}
+.nexus-page .nx2-outro-line {width:45px;height:2px;flex:none;
+  background:linear-gradient(90deg,#64e2f7,#e2b16f);box-shadow:0 0 14px rgba(84,212,240,.26);}
+.nexus-page .nx2-outro p {font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.5;letter-spacing:-.015em;
+  margin:0;color:#93aebf;}
+.nexus-page .nx2-outro strong {color:#e6f7fd;font-weight:670;}
+@media(max-width:920px) {
+  .nexus-page .nx2-layout {grid-template-columns:1fr;row-gap:50px;}
+  .nexus-page .nx2-story h2 {max-width:760px;}
+  .nexus-page .nx2-deck {max-width:730px;}
+  .nexus-page .nx2-section {padding:80px 0 70px;}
+  .nexus-page .nx2-device {max-width:630px;margin:0 auto;}
+  .nexus-page .nx2-outro {margin-top:48px;}
+}
+@media(max-width:520px) {
+  .nexus-page .nx2-section {padding:66px 0 58px;}
+  .nexus-page .nx2-story h2 {font-size:clamp(2.05rem,8.8vw,2.8rem);}
+  .nexus-page .nx2-deck {line-height:1.65;}
+  .nexus-page .nx2-point {grid-template-columns:33px minmax(0,1fr);}
+  .nexus-page .nx2-device-top,.nexus-page .nx2-device-bottom {padding:16px;font-size:8px;letter-spacing:.1em;}
+  .nexus-page .nx2-field {height:330px;}
+  .nexus-page .nx2-node {min-width:0;width:38%;min-height:76px;padding:11px 9px;}
+  .nexus-page .nx2-node-a,.nexus-page .nx2-node-c {left:3%;}
+  .nexus-page .nx2-node-b,.nexus-page .nx2-node-d {right:3%;}
+  .nexus-page .nx2-node-top {font-size:7px;margin-bottom:6px;}
+  .nexus-page .nx2-node strong {font-size:11px;}
+  .nexus-page .nx2-node-lines {margin-top:9px;}
+  .nexus-page .nx2-void {width:100px;height:100px;}
+  .nexus-page .nx2-void-text {font-size:8px;}
+  .nexus-page .nx2-outro {align-items:flex-start;gap:14px;margin-top:43px;}
+  .nexus-page .nx2-outro-line {width:22px;margin-top:11px;}
+}
+
+
+
+/* NEXUS CONNECTED KNOWLEDGE / SECTION 02 / V1: scoped, reference-faithful */
+.nexus-page .nxck-section {position:relative;isolation:isolate;overflow:hidden;
+  padding:43px 0 69px;border-top:1px solid rgba(58,193,231,.11);
+  background:radial-gradient(ellipse 60% 42% at 50% 48%,#05283a 0%,transparent 81%),
+    linear-gradient(155deg,#031423 0%,#041626 54%,#031323 100%);}
+.nexus-page .nxck-section::before {content:"";position:absolute;z-index:-1;pointer-events:none;
+  top:-140px;left:-90px;width:480px;height:460px;
+  background:linear-gradient(130deg,transparent 28%,rgba(0,177,241,.13) 29%,transparent 30%,transparent 46%,rgba(0,143,217,.12) 47%,transparent 49%);
+  transform:skewX(-19deg);filter:blur(3px);opacity:.8;}
+.nexus-page .nxck-section::after {content:"";position:absolute;z-index:-1;pointer-events:none;
+  right:-180px;bottom:-180px;width:710px;height:390px;
+  background:radial-gradient(ellipse at 60% 70%,rgba(0,150,217,.19),transparent 61%);transform:rotate(-12deg);}
+.nexus-page .nxck-container {width:min(1290px,calc(100% - 52px));max-width:none;margin-inline:auto;}
+.nexus-page .nxck-kicker {margin:0 auto 18px;display:flex;align-items:center;justify-content:center;
+  gap:25px;text-align:center;color:#51e5f5;font-size:11px;line-height:1.5;font-weight:800;letter-spacing:.28em;}
+.nexus-page .nxck-kicker span {width:39px;height:1px;flex:none;background:linear-gradient(90deg,transparent,#34d5ed);}
+.nexus-page .nxck-kicker span:last-child {transform:rotate(180deg);}
+.nexus-page .nxck-heading {text-align:center;max-width:1050px;margin:0 auto 15px;
+  color:#f0f5fd;letter-spacing:-.035em;line-height:1.14;font-size:clamp(2.25rem,3.4vw,3.25rem);font-weight:780;}
+.nexus-page .nxck-heading span {display:block;color:#79e7f5;
+  background:linear-gradient(105deg,#51ceef 8%,#9ee9f4 67%,#4ec5e9 100%);
+  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.nexus-page .nxck-deck {max-width:800px;margin:0 auto;color:#b7c8d9;text-align:center;
+  font-size:clamp(1.02rem,1.35vw,1.22rem);line-height:1.55;}
+.nexus-page .nxck-desktop-network {position:relative;display:block;max-width:1215px;
+  width:100%;margin:15px auto 2px;padding:0;}
+.nexus-page .nxck-desktop-network img {display:block;max-width:100%;width:100%;height:auto;
+  object-fit:contain;user-select:none;}
+.nexus-page .nxck-visually-hidden {position:absolute!important;width:1px!important;height:1px!important;
+  padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;
+  white-space:nowrap!important;border:0!important;}
+.nexus-page .nxck-mobile-network {display:none;}
+.nexus-page .nxck-benefits {max-width:1145px;margin:0 auto 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0;align-items:center;color:#d8eefa;}
+.nexus-page .nxck-benefit {display:flex;align-items:center;gap:20px;min-width:0;padding:8px 24px 10px;}
+.nexus-page .nxck-benefit + .nxck-benefit {border-left:1px solid rgba(84,208,235,.37);}
+.nexus-page .nxck-benefit svg {flex:none;width:37px;height:37px;fill:none;
+  stroke:#65e6f8;stroke-width:1.6;filter:drop-shadow(0 0 5px rgba(43,218,247,.28));}
+.nexus-page .nxck-benefit h3 {margin:0 0 5px;color:#f1f7fc;font-size:16px;font-weight:720;line-height:1.25;}
+.nexus-page .nxck-benefit p {margin:0;color:#a7bbcd;font-size:13px;line-height:1.55;}
+.nexus-page .nxck-closing {max-width:1145px;margin:24px auto 0;padding:29px 4px 0;border-top:1px solid rgba(92,186,216,.15);
+  color:#d6e5f1;display:flex;align-items:center;justify-content:center;gap:28px;text-align:center;
+  font-size:clamp(1rem,1.25vw,1.16rem);line-height:1.5;letter-spacing:-.005em;}
+.nexus-page .nxck-closing strong {font-weight:700;color:#f6faff;}
+.nexus-page .nxck-closing .nxck-closing-rule {display:block;flex:none;width:45px;height:2px;background:linear-gradient(90deg,#4be5f6 5%,#e7b46c 96%);}
+.nexus-page .nxck-closing .nxck-closing-text {min-width:0;}
+@media(max-width:900px){
+  .nexus-page .nxck-section {padding:55px 0 70px;}
+  .nexus-page .nxck-heading {font-size:clamp(2rem,4.9vw,2.85rem);}
+  .nexus-page .nxck-benefit {padding:10px 15px;gap:12px;}
+  .nexus-page .nxck-benefit svg {width:28px;height:28px;}
+  .nexus-page .nxck-benefit h3 {font-size:13px;}
+  .nexus-page .nxck-benefit p {font-size:11px;}
+}
+@media(max-width:680px){
+  .nexus-page .nxck-section {padding:64px 0 62px;}
+  .nexus-page .nxck-container {width:min(100% - 34px,580px);}
+  .nexus-page .nxck-kicker {font-size:9px;letter-spacing:.16em;gap:12px;margin-bottom:24px;}
+  .nexus-page .nxck-kicker span {width:22px;}
+  .nexus-page .nxck-heading {font-size:clamp(2rem,7.6vw,3rem);line-height:1.13;letter-spacing:-.04em;}
+  .nexus-page .nxck-deck {font-size:14px;line-height:1.7;max-width:465px;}
+  .nexus-page .nxck-desktop-network {display:none;}
+  .nexus-page .nxck-mobile-network {display:block;overflow:hidden;position:relative;margin:28px auto 28px;
+    max-width:510px;border-radius:23px;padding:23px 18px 17px;
+    background:radial-gradient(ellipse at 50% 49%,rgba(0,120,198,.2),transparent 60%),
+      linear-gradient(150deg,#0b3453,#051424 38%,#03101f 79%,#071d2e);
+    border:1px solid rgba(89,233,255,.82);
+    box-shadow:inset 0 0 0 1px rgba(80,235,255,.16),inset 0 0 29px rgba(49,194,242,.1),
+    0 0 23px rgba(0,190,255,.25),0 16px 40px rgba(0,0,0,.34);}
+  .nexus-page .nxck-mobile-network::before {content:"";position:absolute;inset:0;pointer-events:none;
+    border-radius:inherit;background:linear-gradient(126deg,rgba(134,234,255,.18),transparent 28%,transparent 77%,rgba(243,176,91,.12));}
+  .nexus-page .nxck-mobile-top {position:relative;display:flex;flex-direction:column;gap:5px;
+    align-items:center;text-align:center;letter-spacing:.2em;color:#f4fbff;}
+  .nexus-page .nxck-mobile-top strong {font-size:15px;letter-spacing:.24em;}
+  .nexus-page .nxck-mobile-top span {font-size:9px;color:#60dbf0;}
+  .nexus-page .nxck-mobile-subtitle {margin:22px 0 9px;text-align:center;color:#89bbd1;
+    font-size:9px;letter-spacing:.2em;font-weight:750;text-transform:uppercase;}
+  .nexus-page .nxck-source-grid,.nexus-page .nxck-outcome-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+  .nexus-page .nxck-source-grid span,.nexus-page .nxck-outcome-grid span {display:flex;align-items:center;justify-content:center;
+    min-height:43px;padding:9px 5px;text-align:center;border-radius:9px;color:#d7f1fa;
+    background:linear-gradient(155deg,rgba(20,76,103,.7),rgba(4,21,37,.77));
+    border:1px solid rgba(74,196,231,.26);font-size:11px;font-weight:650;}
+  .nexus-page .nxck-mobile-globe {position:relative;height:196px;text-align:center;margin:3px auto 0;}
+  .nexus-page .nxck-mobile-globe img {height:175px;max-width:90%;width:auto;object-fit:contain;display:block;margin:0 auto;}
+  .nexus-page .nxck-mobile-globe span {display:block;margin-top:-3px;color:#a9eafb;letter-spacing:.2em;font-size:9px;}
+  .nexus-page .nxck-mobile-foot {margin:18px 0 0;color:#e9b978;text-align:center;font-size:8px;letter-spacing:.15em;}
+  .nexus-page .nxck-benefits {grid-template-columns:1fr;max-width:530px;margin-bottom:27px;}
+  .nexus-page .nxck-benefit {padding:13px 8px;gap:17px;}
+  .nexus-page .nxck-benefit + .nxck-benefit {border-left:0;border-top:1px solid rgba(76,196,226,.16);}
+  .nexus-page .nxck-benefit svg {width:34px;height:34px;}
+  .nexus-page .nxck-benefit h3 {font-size:15px;}
+  .nexus-page .nxck-benefit p {font-size:12px;}
+  .nexus-page .nxck-closing {margin-top:27px;padding:25px 2px 0;gap:14px;font-size:14px;text-align:left;}
+  .nexus-page .nxck-closing .nxck-closing-rule {width:25px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .nexus-page .nxck-section * {scroll-behavior:auto!important;transition:none!important;animation:none!important;}
+}
+
+
+
+
+
+
+/* NEXUS INTERACTIVE ARCHITECTURE / SECTION 03 / V2 */
+.nexus-page .nx3i-section{position:relative;isolation:isolate;overflow:hidden;padding:86px 0 75px;background:radial-gradient(ellipse at 81% 46%,rgba(8,92,141,.11),transparent 65%),linear-gradient(130deg,#03111c,#041725 49%,#02101c);border-top:1px solid rgba(74,215,247,.12);border-bottom:1px solid rgba(77,192,224,.10);color:#f3f9fd}
+.nexus-page .nx3i-container{width:min(1390px,calc(100% - 76px));max-width:none;margin:0 auto}
+.nexus-page .nx3i-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.34fr);align-items:center;gap:clamp(24px,3vw,56px)}
+.nexus-page .nx3i-copy{min-width:0;position:relative;z-index:2}
+.nexus-page .nx3i-kicker{display:flex;align-items:center;gap:13px;margin:0 0 23px;color:#53eaff;font-size:10px;letter-spacing:.19em;font-weight:800;text-transform:uppercase}
+.nexus-page .nx3i-kicker>span{display:block;flex:none;width:42px;height:2px;background:linear-gradient(90deg,#23d6f7,#f2b86c)}
+.nexus-page .nx3i-copy h2{margin:0;max-width:590px;color:#f2f8ff;font-size:clamp(2rem,3.45vw,3.4rem);line-height:1.09;font-weight:780;letter-spacing:-.047em}
+.nexus-page .nx3i-copy h2 em{display:block;color:#76e0f1;font-style:normal;background:linear-gradient(92deg,#48d9f5,#a7edf7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-top:5px}
+.nexus-page .nx3i-lead{max-width:530px;margin:21px 0 26px;color:#b0c6d5;font-size:clamp(14px,1.2vw,17px);line-height:1.65}
+.nexus-page .nx3i-matrix{max-width:530px;display:grid;gap:9px}
+.nexus-page .nx3i-item{position:relative;overflow:hidden;border-radius:13px;background:linear-gradient(113deg,rgba(20,86,115,.4),rgba(4,31,49,.8));border:1px solid rgba(79,205,233,.36);box-shadow:inset 0 1px 0 rgba(116,210,239,.11),0 8px 25px rgba(0,0,0,.12);transition:border-color .22s ease,box-shadow .22s ease,background .22s ease}
+.nexus-page .nx3i-item.is-active{border-color:#78efff;background:linear-gradient(118deg,rgba(14,103,139,.77),rgba(4,36,59,.96));box-shadow:0 0 0 1px rgba(125,240,255,.28),0 0 22px rgba(0,206,255,.38),inset 0 0 24px rgba(12,192,238,.15),inset 0 1px rgba(203,253,255,.3)}
+.nexus-page .nx3i-item h3{margin:0}
+.nexus-page .nx3i-trigger{appearance:none;-webkit-appearance:none;display:grid;grid-template-columns:79px minmax(0,1fr) 26px;align-items:center;width:100%;min-height:77px;padding:13px 15px 13px 7px;gap:8px;border:none;background:transparent;color:inherit;cursor:pointer;text-align:left;font-family:inherit}
+.nexus-page .nx3i-trigger:focus-visible,.nexus-page .nx3i-hotspot:focus-visible{outline:2px solid #d9fbff;outline-offset:-4px}
+.nexus-page .nx3i-symbol{height:45px;border-right:1px solid rgba(62,191,223,.35);display:grid;place-items:center;color:#8cefff}
+.nexus-page .nx3i-symbol svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(48,219,255,.6))}
+.nexus-page .nx3i-main{display:block;min-width:0}
+.nexus-page .nx3i-main strong{display:block;color:#f4faff;font-size:clamp(16px,1.55vw,20px);font-weight:740;letter-spacing:-.025em;line-height:1.12}
+.nexus-page .nx3i-main small{display:block;color:#b3cedd;font-size:12px;line-height:1.5;margin-top:5px;font-weight:450}
+.nexus-page .nx3i-chevron{width:22px;height:22px;fill:none;stroke:#d7faff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;justify-self:end;transition:transform .23s ease}
+.nexus-page .nx3i-item.is-active .nx3i-chevron{transform:rotate(180deg)}
+.nexus-page .nx3i-detail{border-top:1px solid rgba(95,206,236,.26);padding:12px 19px 16px 100px;background:linear-gradient(110deg,rgba(4,23,37,.48),rgba(3,31,48,.17));}
+.nexus-page .nx3i-detail[hidden]{display:none}
+.nexus-page .nx3i-detail p{margin:0;color:#c2d9e6;line-height:1.6;font-size:12.5px}
+.nexus-page .nx3i-display{position:relative;min-width:0;align-self:center}
+.nexus-page .nx3i-artwork{position:relative;isolation:isolate;width:100%;aspect-ratio:877/763;}
+.nexus-page .nx3i-artwork>img{display:block;position:relative;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.nexus-page .nx3i-overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+/* NEXUS SECTION 03 SELECTIVE ILLUMINATION V3 */
+.nexus-page .nx3i-glass-beam{opacity:0;transition:opacity .34s ease;}
+.nexus-page .nx3i-glass-beam.is-on{opacity:1}
+/* Bright, layered illumination ONLY on the selected suspended glass plane. */
+.nexus-page .nx3i-beam-soft{
+  fill:rgba(26,201,255,.26);
+  stroke:rgba(25,222,255,.95);
+  stroke-width:13;
+  filter:blur(8px);
+}
+.nexus-page .nx3i-beam-line{
+  display:none;
+  fill:none;
+  stroke:#d6fcff;
+  stroke-width:3.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  filter:drop-shadow(0 0 4px #abfaff) drop-shadow(0 0 12px #03d4ff);
+}
+/* Follow the selected stage down the glass stack. */
+.nexus-page .nx3i-artwork::after{
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(ellipse 48% 11% at 52% var(--nx3i-spot-y,28%),
+    rgba(169,253,255,.32) 0%, rgba(42,216,250,.18) 44%, transparent 100%);
+  mix-blend-mode:screen;
+}
+.nexus-page .nx3i-section[data-active="capture"] .nx3i-artwork{--nx3i-spot-y:28%}
+.nexus-page .nx3i-section[data-active="index"] .nx3i-artwork{--nx3i-spot-y:46%}
+.nexus-page .nx3i-section[data-active="retrieve"] .nx3i-artwork{--nx3i-spot-y:60%}
+.nexus-page .nx3i-section[data-active="command"] .nx3i-artwork{--nx3i-spot-y:74%}
+.nexus-page .nx3i-glass-beam.is-on .nx3i-beam-soft{animation:nx3i-bloom 2.6s ease-in-out infinite alternate}
+@keyframes nx3i-bloom{from{stroke-opacity:.73;fill-opacity:.72}to{stroke-opacity:1;fill-opacity:1}}
+
+.nexus-page .nx3i-hotspot{position:absolute;z-index:2;left:13%;width:79%;height:12%;border:0;border-radius:8px;background:transparent;cursor:pointer;transform:skewY(-3deg)}
+.nexus-page .nx3i-hotspot[data-stage="capture"]{top:20%}
+.nexus-page .nx3i-hotspot[data-stage="index"]{top:37%}
+.nexus-page .nx3i-hotspot[data-stage="retrieve"]{top:52%}
+.nexus-page .nx3i-hotspot[data-stage="command"]{top:68%}
+.nexus-page .nx3i-live{display:flex;align-items:center;justify-content:center;gap:9px;margin:-10px 0 0;color:#8eb6c8;font-size:9px;letter-spacing:.2em;font-weight:720;text-transform:uppercase}
+.nexus-page .nx3i-live strong{font-weight:800;color:#8eefff}
+.nexus-page .nx3i-live-dot{width:5px;height:5px;border-radius:50%;background:#9ffbff;box-shadow:0 0 9px #04d8fc}
+.nexus-page .nx3i-ending{display:flex;align-items:center;gap:19px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(86,204,228,.22)}
+.nexus-page .nx3i-ending p{flex:1;margin:0;color:#b4cad8;font-size:clamp(14px,1.15vw,16px);line-height:1.65}
+.nexus-page .nx3i-ending strong{color:#f4faff;font-weight:730}
+.nexus-page .nx3i-accent{height:2px;width:43px;flex:none;background:linear-gradient(90deg,#41e3fa,#efb56d)}
+.nexus-page .nx3i-page-index{color:#8ca8bd;letter-spacing:.2em;font-size:10px;flex:none}
+@media(max-width:1060px){.nexus-page .nx3i-container{width:calc(100% - 48px)}.nexus-page .nx3i-grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:18px}.nexus-page .nx3i-copy h2{font-size:clamp(1.8rem,3.9vw,2.9rem)}.nexus-page .nx3i-trigger{grid-template-columns:60px minmax(0,1fr) 22px}.nexus-page .nx3i-symbol{height:42px}.nexus-page .nx3i-detail{padding-left:80px}}
+@media(max-width:760px){.nexus-page .nx3i-section{padding:67px 0 52px}.nexus-page .nx3i-grid{grid-template-columns:minmax(0,1fr);gap:24px}.nexus-page .nx3i-copy h2{font-size:clamp(2rem,6.5vw,3.3rem)}.nexus-page .nx3i-lead{max-width:660px}.nexus-page .nx3i-matrix{max-width:none}.nexus-page .nx3i-display{width:min(100%,600px);margin:0 auto}.nexus-page .nx3i-ending{margin-top:25px}}
+@media(max-width:450px){.nexus-page .nx3i-container{width:calc(100% - 32px)}.nexus-page .nx3i-kicker{font-size:9px}.nexus-page .nx3i-copy h2{font-size:clamp(1.85rem,8vw,2.45rem)}.nexus-page .nx3i-lead{font-size:14px}.nexus-page .nx3i-trigger{grid-template-columns:57px minmax(0,1fr) 22px;min-height:71px;padding:11px 10px 11px 4px;gap:6px}.nexus-page .nx3i-main strong{font-size:16px}.nexus-page .nx3i-main small{font-size:11px}.nexus-page .nx3i-detail{padding:12px 13px 15px 72px}.nexus-page .nx3i-detail p{font-size:12px}.nexus-page .nx3i-live{font-size:8px;letter-spacing:.12em;margin:-5px 0 0}.nexus-page .nx3i-ending{align-items:flex-start;gap:12px}.nexus-page .nx3i-ending p{font-size:13px}.nexus-page .nx3i-accent{width:27px;margin-top:9px}.nexus-page .nx3i-page-index{display:none}}
+@media(prefers-reduced-motion:reduce){.nexus-page .nx3i-glass-beam,.nexus-page .nx3i-chevron{transition:none!important;animation:none!important}}
+
+
+/* NEXUS SECTION 04 / CAPABILITY SHOWCASE / V1 */
+.nexus-page .nx4-section{position:relative;isolation:isolate;overflow:hidden;padding:94px 0 90px;background:radial-gradient(ellipse at 15% 45%,rgba(0,116,176,.12),transparent 58%),radial-gradient(ellipse at 90% 84%,rgba(9,87,144,.13),transparent 55%),linear-gradient(165deg,#04101c,#061626 56%,#03111d);color:#f1f8fd;border-bottom:1px solid rgba(64,216,255,.14)}
+.nexus-page .nx4-container{width:min(1300px,calc(100% - 72px));margin:auto}
+.nexus-page .nx4-head{text-align:center;margin:0 auto 49px;max-width:800px}
+.nexus-page .nx4-kicker{margin:0 0 20px;display:flex;gap:13px;align-items:center;justify-content:center;color:#65ecff;font-size:11px;font-weight:800;line-height:1.4;letter-spacing:.23em}
+.nexus-page .nx4-kicker>span{width:37px;height:2px;background:linear-gradient(90deg,#2dd9fa,#efb76c)}
+.nexus-page .nx4-head h2{margin:0 auto 20px;font-size:clamp(2.4rem,4.4vw,4.5rem);font-weight:800;line-height:1.075;letter-spacing:-.055em;max-width:850px;color:#f4f9ff}
+.nexus-page .nx4-head h2 em{font-style:normal;color:#68dcf2;background:linear-gradient(110deg,#65dcff,#c4fcff 68%,#59d7ee);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nexus-page .nx4-intro{margin:0 auto;max-width:695px;color:#b1c8d6;line-height:1.8;font-size:clamp(15px,1.25vw,18px)}
+.nexus-page .nx4-device-wrap{position:relative;max-width:1150px;margin:0 auto 60px;isolation:isolate}
+.nexus-page .nx4-device-wrap::before{content:"";position:absolute;z-index:-1;inset:-7px -10px -18px;border-radius:36px;background:radial-gradient(ellipse at 19% 35%,rgba(0,212,255,.15),transparent 52%),radial-gradient(ellipse at 91% 55%,rgba(246,177,85,.15),transparent 46%);filter:blur(22px);pointer-events:none}
+.nexus-page .nx4-device-wrap::after{content:"";position:absolute;z-index:-1;left:10%;right:10%;height:50px;bottom:-35px;background:linear-gradient(90deg,transparent,rgba(0,221,255,.23) 24%,rgba(24,190,244,.32) 48%,rgba(234,171,78,.17) 83%,transparent);filter:blur(20px);transform:perspective(80px) rotateX(50deg);pointer-events:none}
+.nexus-page .nx4-device{overflow:hidden;position:relative;border:1px solid transparent;border-radius:27px;background:linear-gradient(150deg,#061b2b,#041320 66%,#081b29) padding-box,linear-gradient(105deg,#54dfff,#0a7397 33%,#1d465d 64%,#ffb55c 91%,#c7e9fa 100%) border-box;box-shadow:inset 0 1px rgba(229,255,255,.15),0 0 26px rgba(11,180,218,.22),0 20px 75px rgba(0,0,0,.45)}
+.nexus-page .nx4-device::before{content:"";z-index:0;position:absolute;inset:1px 1px auto;height:83px;border-radius:25px 25px 0 0;background:linear-gradient(180deg,rgba(38,138,183,.28),rgba(6,33,53,.1) 55%,transparent);pointer-events:none}
+.nexus-page .nx4-device::after{content:"";z-index:0;position:absolute;top:-36%;right:-17%;width:52%;height:67%;border:1px solid rgba(143,225,250,.08);border-radius:50%;transform:rotate(-23deg);pointer-events:none}
+.nexus-page .nx4-device-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 31px;border-bottom:1px solid rgba(82,211,250,.15)}
+.nexus-page .nx4-brand{display:flex;align-items:center;gap:12px;min-width:0;color:#e4faff;font-size:11px;letter-spacing:.18em;font-weight:800;white-space:nowrap}
+.nexus-page .nx4-brand svg{width:36px;height:20px;fill:none;stroke:#70ebff;stroke-width:2.1;filter:drop-shadow(0 0 5px rgba(17,219,255,.5));flex:none}
+.nexus-page .nx4-brand i{height:14px;width:1px;background:rgba(117,222,244,.28);margin:0 4px}
+.nexus-page .nx4-brand span:last-child{font-size:9px;color:#8bc0d5}
+.nexus-page .nx4-demo-label{font-size:9px;font-weight:800;letter-spacing:.18em;color:#f3c58b;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.nexus-page .nx4-demo-label>span{width:6px;height:6px;border-radius:50%;background:#ffd394;box-shadow:0 0 9px rgba(255,204,128,.65)}
+.nexus-page .nx4-selector{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(3,13,24,.43);padding:13px 17px 0;gap:10px;border-bottom:1px solid rgba(69,184,220,.14)}
+.nexus-page .nx4-tab{position:relative;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;cursor:pointer;border:1px solid rgba(83,175,207,.16);border-bottom:0;border-radius:13px 13px 0 0;background:rgba(10,40,59,.43);padding:16px 19px 15px;min-width:0;color:#e2f0f7;transition:background .2s ease,box-shadow .2s ease,border-color .2s ease}
+.nexus-page .nx4-tab:hover{border-color:rgba(114,228,255,.5);background:rgba(11,67,91,.55)}
+.nexus-page .nx4-tab:focus-visible{outline:2px solid #b3f9ff;outline-offset:3px}
+.nexus-page .nx4-tab.is-active{border-color:rgba(106,230,250,.8);background:linear-gradient(160deg,rgba(18,103,139,.67),rgba(7,38,61,.83));box-shadow:inset 0 1px rgba(181,253,255,.23),inset 0 0 26px rgba(0,184,229,.13),0 -3px 19px rgba(0,215,255,.14)}
+.nexus-page .nx4-tab.is-active::after{content:"";position:absolute;bottom:0;left:18px;right:18px;height:2px;background:linear-gradient(90deg,#38ddff,#e9fbff,#e8b56f);box-shadow:0 0 12px #18d9fa}
+.nexus-page .nx4-tab-number{font-size:9px;font-weight:800;letter-spacing:.18em;color:#62cde4}
+.nexus-page .nx4-tab strong{font-size:17px;line-height:1.25;font-weight:750;letter-spacing:-.025em;color:#edfaff}
+.nexus-page .nx4-tab small{font-size:11px;line-height:1.45;color:#92b1c1}
+.nexus-page .nx4-demo{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:0;min-height:365px;position:relative;z-index:1;outline:none}
+.nexus-page .nx4-demo:focus-visible{outline:2px solid #67e8f9;outline-offset:-3px}
+.nexus-page .nx4-demomain{padding:35px 39px 31px;min-width:0}
+.nexus-page .nx4-query-head{display:flex;align-items:center;gap:12px;color:#73def1;font-size:10px;font-weight:850;letter-spacing:.18em}
+.nexus-page .nx4-symbol{width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px solid rgba(73,231,255,.34);border-radius:7px;background:#092c44}
+.nexus-page .nx4-symbol svg{width:14px;height:14px;fill:none;stroke:#abf5ff;stroke-width:1.7;stroke-linecap:round}
+.nexus-page .nx4-query-type{margin-left:auto;color:#7295a8;font-size:9px;letter-spacing:.1em}
+.nexus-page .nx4-query{margin:20px 0 27px;font-size:clamp(21px,2.2vw,29px);line-height:1.32;font-weight:700;letter-spacing:-.035em;max-width:640px;color:#f1fbff;min-height:73px}
+.nexus-page .nx4-response{position:relative;border:1px solid rgba(78,206,245,.28);border-radius:16px;background:radial-gradient(ellipse at 100% 0,rgba(0,163,219,.13),transparent 56%),linear-gradient(145deg,rgba(11,52,78,.85),rgba(4,23,40,.93));padding:23px 24px 24px;box-shadow:inset 0 1px rgba(161,241,255,.08)}
+.nexus-page .nx4-response::before{content:"";position:absolute;inset:-1px auto auto 18px;width:115px;height:1px;background:linear-gradient(90deg,#42e6ff,transparent);box-shadow:0 0 11px #28dcff}
+.nexus-page .nx4-response-heading{display:flex;gap:11px;align-items:center;font-size:9px;font-weight:850;letter-spacing:.17em;color:#abf0ff}
+.nexus-page .nx4-pulse{width:7px;height:7px;flex:none;border-radius:50%;background:#72f1ff;box-shadow:0 0 0 3px rgba(36,208,252,.1),0 0 12px rgba(20,204,255,.75)}
+.nexus-page .nx4-response-heading>span:last-child{margin-left:auto;color:#79a4b7;white-space:nowrap;font-size:8px}
+.nexus-page .nx4-response p{margin:15px 0 0;color:#d5e9f4;font-size:15px;line-height:1.75;max-width:650px;min-height:55px}
+.nexus-page .nx4-sources{margin:27px 0 0}
+.nexus-page .nx4-sources-label{display:flex;align-items:center;gap:11px;font-size:10px;letter-spacing:.16em;font-weight:850;color:#76dff4}
+.nexus-page .nx4-sources-label>span:first-child{display:block;width:21px;height:1px;background:#47caea;box-shadow:0 0 8px #50d5ee}
+.nexus-page .nx4-sources-label>span:last-child{color:#749cad;font-size:9px;letter-spacing:.1em;margin-left:auto}
+.nexus-page .nx4-source-items{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.nexus-page .nx4-source-items span{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid rgba(103,215,246,.24);border-radius:9px;background:rgba(5,40,61,.65);color:#c4e6f3;font-size:11px}
+.nexus-page .nx4-source-items span::before{content:"";width:5px;height:5px;background:#43cefa;border-radius:1px;transform:rotate(45deg)}
+.nexus-page .nx4-context{border-left:1px solid rgba(87,194,222,.14);background:radial-gradient(ellipse at 50% 45%,rgba(9,105,155,.2),transparent 76%),linear-gradient(150deg,rgba(10,32,49,.65),rgba(3,15,26,.65));padding:30px 26px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;min-width:0}
+.nexus-page .nx4-context>p:first-child{font-size:10px;letter-spacing:.19em;color:#75d9ee;font-weight:850;margin:0;display:flex;justify-content:space-between;gap:12px;white-space:nowrap}
+.nexus-page .nx4-context>p:first-child span{font-size:8px;color:#88b2c4}
+.nexus-page .nx4-network{width:100%;max-width:250px;align-self:center;filter:drop-shadow(0 0 11px rgba(13,202,255,.34))}
+.nexus-page .nx4-network svg{width:100%;height:auto;display:block}
+.nexus-page .nx4-context-foot{display:flex;align-items:center;gap:10px;font-size:11px;line-height:1.5;color:#b4d2e2;margin:0}
+.nexus-page .nx4-context-dot{width:6px;height:6px;background:#f8ba68;box-shadow:0 0 8px #eda449;border-radius:50%;flex:none}
+.nexus-page .nx4-device-bottom{padding:17px 31px;position:relative;display:flex;justify-content:space-between;gap:14px;background:rgba(4,16,27,.8);border-top:1px solid rgba(90,199,230,.16);font-size:9px;font-weight:850;letter-spacing:.17em;color:#a3d8e8}
+.nexus-page .nx4-device-bottom>span:last-child{color:#eabc75}
+.nexus-page .nx4-device-bottom i{display:inline-block;width:17px;height:1px;background:rgba(216,183,127,.45);vertical-align:middle;margin:0 6px}
+.nexus-page .nx4-footnotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1150px;margin:0 auto 39px}
+.nexus-page .nx4-footnotes>div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:6px 14px;align-content:start;border-top:1px solid rgba(65,189,222,.27);padding:23px 5px 9px}
+.nexus-page .nx4-footicon{grid-row:span 2;color:#63eaff;border:1px solid rgba(74,201,231,.31);border-radius:12px;display:flex;align-items:center;justify-content:center;height:43px;width:43px;font-size:12px;font-weight:850;box-shadow:inset 0 0 13px rgba(9,147,182,.1)}
+.nexus-page .nx4-footnotes h3{margin:0;color:#e5f7ff;font-size:15px;font-weight:750}
+.nexus-page .nx4-footnotes p{margin:0;color:#91b1c1;font-size:12px;line-height:1.65}
+.nexus-page .nx4-endline{display:flex;align-items:center;gap:18px;border-top:1px solid rgba(78,191,220,.2);padding-top:24px;max-width:1150px;margin:0 auto}
+.nexus-page .nx4-endbar{width:45px;height:2px;background:linear-gradient(90deg,#2bdaff,#f2b66e);flex:none}
+.nexus-page .nx4-endline p{color:#9fbbca;line-height:1.6;font-size:14px;margin:0;flex:1}
+.nexus-page .nx4-endline strong{color:#e4f7ff}
+.nexus-page .nx4-endline a{color:#83eaff;text-decoration:none;font-weight:800;white-space:nowrap;font-size:13px}
+.nexus-page .nx4-endline a:hover{text-decoration:underline;color:#d7fdff}
+.nexus-page .nx4-endline a:focus-visible{outline:2px solid #a6f9ff;outline-offset:4px}
+@media(max-width:920px){.nexus-page .nx4-container{width:calc(100% - 48px)}.nexus-page .nx4-demo{grid-template-columns:minmax(0,1fr) 225px}.nexus-page .nx4-demomain{padding:28px 25px}.nexus-page .nx4-context{padding:25px 18px}.nexus-page .nx4-brand span:last-child{display:none}.nexus-page .nx4-brand i{display:none}}
+@media(max-width:700px){.nexus-page .nx4-section{padding:68px 0 65px}.nexus-page .nx4-container{width:calc(100% - 32px)}.nexus-page .nx4-head{margin-bottom:32px}.nexus-page .nx4-head h2{font-size:clamp(2.2rem,8vw,3.2rem)}.nexus-page .nx4-intro{font-size:14px}.nexus-page .nx4-device-top{padding:17px 17px}.nexus-page .nx4-brand{font-size:10px;gap:7px;letter-spacing:.1em}.nexus-page .nx4-brand svg{width:25px}.nexus-page .nx4-demo-label{font-size:7px;letter-spacing:.1em}.nexus-page .nx4-selector{gap:5px;padding:10px 10px 0}.nexus-page .nx4-tab{padding:12px 10px;gap:5px}.nexus-page .nx4-tab-number{font-size:8px;letter-spacing:.07em}.nexus-page .nx4-tab strong{font-size:12px;letter-spacing:-.02em}.nexus-page .nx4-tab small{display:none}.nexus-page .nx4-demo{grid-template-columns:1fr}.nexus-page .nx4-demomain{padding:27px 18px}.nexus-page .nx4-query{font-size:21px;min-height:0}.nexus-page .nx4-response{padding:20px 17px}.nexus-page .nx4-response p{font-size:13px;min-height:0}.nexus-page .nx4-context{border-left:0;border-top:1px solid rgba(87,194,222,.14);padding:17px 19px;display:grid;grid-template-columns:120px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:3px 16px}.nexus-page .nx4-context>p:first-child{display:block;font-size:9px;white-space:normal}.nexus-page .nx4-context>p:first-child span{display:block;margin-top:8px}.nexus-page .nx4-network{width:140px;max-width:100%;grid-column:2;grid-row:1 / span 2;justify-self:end}.nexus-page .nx4-context-foot{grid-column:1;grid-row:2;font-size:10px}.nexus-page .nx4-device-bottom{padding:13px 17px;font-size:8px;letter-spacing:.04em}.nexus-page .nx4-footnotes{grid-template-columns:1fr;gap:6px;margin-bottom:22px}.nexus-page .nx4-footnotes>div{padding:15px 2px;gap:4px 13px}.nexus-page .nx4-endline{flex-wrap:wrap;gap:10px 12px}.nexus-page .nx4-endline p{font-size:13px;flex-basis:calc(100% - 58px)}.nexus-page .nx4-endline a{margin-left:57px}}
+@media(max-width:385px){.nexus-page .nx4-query-type{display:none}.nexus-page .nx4-sources-label>span:last-child{display:none}.nexus-page .nx4-response-heading>span:last-child{display:none}.nexus-page .nx4-device-bottom{font-size:7px}.nexus-page .nx4-tab-number{font-size:7px}.nexus-page .nx4-tab strong{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.nexus-page .nx4-tab,.nexus-page .nx4-response{transition:none!important;animation:none!important}}
+
+
+/* NEXUS SECTION 04 / PRECISION OPTICAL REFLECTIONS / V1 */
+/* The master housing takes on the same cool-cyan / warm-gold cut-glass edges. */
+.nexus-page .nx4-device-wrap::before {
+  inset:-13px -16px -24px;
+  background:
+    radial-gradient(ellipse at 13% 34%,rgba(57,221,255,.21),transparent 43%),
+    radial-gradient(ellipse at 89% 69%,rgba(244,176,90,.18),transparent 45%);
+  filter:blur(29px);
+}
+.nexus-page .nx4-device-wrap::after {
+  bottom:-41px;height:62px;left:11%;right:11%;opacity:.8;
+  background:linear-gradient(90deg,transparent 0%,rgba(12,205,255,.26) 19%,rgba(152,242,255,.32) 43%,rgba(19,150,211,.13) 64%,rgba(243,180,93,.25) 85%,transparent 100%);
+  filter:blur(21px);
+}
+.nexus-page .nx4-device {
+  border:1px solid transparent;
+  background:
+    radial-gradient(ellipse at 9% -8%,rgba(88,201,238,.12),transparent 39%) padding-box,
+    linear-gradient(155deg,#061b2c 0%,#03111f 60%,#0a1e2e 100%) padding-box,
+    linear-gradient(118deg,#abf7ff 0%,#36cfee 12%,#125472 29%,#143042 60%,#987247 82%,#ffcf88 91%,#8edcf4 100%) border-box;
+  box-shadow:
+    inset 0 1px rgba(232,254,255,.28),
+    inset 0 0 30px rgba(39,164,216,.055),
+    0 0 0 1px rgba(59,160,204,.13),
+    0 0 24px rgba(22,198,244,.18),
+    0 23px 70px rgba(0,0,0,.54);
+}
+.nexus-page .nx4-device::before {
+  background:linear-gradient(180deg,rgba(100,201,236,.19),rgba(14,70,100,.07) 48%,transparent 100%);
+}
+/* Individual capabilities behave as three glass optics, not ordinary flat tabs. */
+.nexus-page .nx4-tab {
+  isolation:isolate;overflow:hidden;
+  border:1px solid transparent;
+  border-radius:14px 14px 0 0;
+  background:
+    linear-gradient(155deg,rgba(11,48,72,.88),rgba(4,20,34,.94) 73%) padding-box,
+    linear-gradient(118deg,rgba(125,224,249,.55),rgba(49,126,158,.22) 43%,rgba(241,177,96,.34) 100%) border-box;
+  box-shadow:inset 0 1px rgba(214,250,255,.12),inset 0 0 24px rgba(6,104,158,.07),0 7px 18px rgba(0,0,0,.12);
+  transition:box-shadow .25s ease,background .25s ease,filter .25s ease,border-color .25s ease;
+}
+.nexus-page .nx4-tab::before {
+  content:"";position:absolute;inset:0 0 auto;height:44%;z-index:0;
+  background:linear-gradient(180deg,rgba(181,246,255,.105),rgba(42,170,218,.025) 58%,transparent);
+  opacity:.72;pointer-events:none;transition:opacity .25s ease;
+}
+.nexus-page .nx4-tab > * {position:relative;z-index:1}
+.nexus-page .nx4-tab:hover {
+  border-color:transparent;
+  background:
+    linear-gradient(154deg,rgba(13,66,91,.88),rgba(5,29,48,.96) 75%) padding-box,
+    linear-gradient(115deg,#bcfaff,#45ccef 29%,rgba(26,86,115,.65) 67%,#ffc47b 100%) border-box;
+  box-shadow:inset 0 1px rgba(222,251,255,.29),inset 0 0 23px rgba(29,190,237,.12),0 -3px 17px rgba(41,211,255,.18);
+}
+.nexus-page .nx4-tab:hover::before {opacity:1}
+.nexus-page .nx4-tab.is-active,
+.nexus-page .nx4-tab.is-active:hover {
+  border-color:transparent;
+  background:
+    radial-gradient(ellipse at 30% -20%,rgba(123,234,255,.27),transparent 64%) padding-box,
+    linear-gradient(145deg,rgba(15,86,120,.94),rgba(5,31,52,.97) 80%) padding-box,
+    linear-gradient(116deg,#f0feff,#51e2ff 23%,#1586b6 55%,#f5c38b 91%,#fff0d6 100%) border-box;
+  box-shadow:
+    inset 0 1px rgba(242,255,255,.48),
+    inset 0 0 28px rgba(32,197,245,.17),
+    0 -5px 18px rgba(41,215,255,.23),
+    0 0 18px rgba(22,173,216,.12);
+}
+.nexus-page .nx4-tab.is-active::before {opacity:1}
+.nexus-page .nx4-tab.is-active::after {
+  left:14px;right:14px;height:2px;bottom:0;
+  background:linear-gradient(90deg,#20d4f4 0%,#e1fcff 48%,#fbc98a 100%);
+  box-shadow:0 0 14px rgba(83,224,255,.73),0 0 22px rgba(241,182,101,.19);
+}
+/* The response and related-record tiles receive understated miniature bevels. */
+.nexus-page .nx4-response {
+  border:1px solid transparent;
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(6,163,213,.16),transparent 59%) padding-box,
+    linear-gradient(150deg,rgba(9,48,72,.95),rgba(3,20,35,.98)) padding-box,
+    linear-gradient(118deg,rgba(153,245,255,.88),rgba(42,145,180,.27) 52%,rgba(240,177,103,.56)) border-box;
+  box-shadow:inset 0 1px rgba(211,253,255,.17),inset 0 0 24px rgba(18,146,190,.065),0 10px 28px rgba(0,0,0,.14);
+}
+.nexus-page .nx4-response::before {height:1px;left:19px;width:30%;background:linear-gradient(90deg,#baf9ff,rgba(68,210,250,.6),transparent);box-shadow:0 0 12px rgba(55,221,255,.6)}
+.nexus-page .nx4-source-items span {
+  border:1px solid transparent;
+  background:linear-gradient(155deg,rgba(12,57,77,.9),rgba(4,31,48,.94)) padding-box,
+             linear-gradient(120deg,rgba(122,220,245,.51),rgba(43,137,169,.21) 60%,rgba(237,176,106,.4)) border-box;
+  box-shadow:inset 0 1px rgba(213,251,255,.07);
+}
+.nexus-page .nx4-context {
+  background:
+    radial-gradient(ellipse at 50% 48%,rgba(12,117,168,.24),transparent 70%),
+    linear-gradient(150deg,rgba(10,39,57,.86),rgba(3,17,29,.89));
+  box-shadow:inset 1px 0 rgba(103,226,250,.075),inset 0 1px rgba(212,250,255,.055);
+}
+/* The three value cards echo the same language at lower intensity. */
+.nexus-page .nx4-footnotes > div {
+  position:relative;isolation:isolate;
+  border:1px solid transparent;
+  border-radius:16px;
+  padding:19px 15px 18px;
+  background:linear-gradient(155deg,rgba(12,42,61,.8),rgba(5,19,32,.85)) padding-box,
+             linear-gradient(115deg,rgba(118,219,245,.46),rgba(38,116,154,.2) 63%,rgba(247,191,117,.37)) border-box;
+  box-shadow:inset 0 1px rgba(196,246,255,.11),0 7px 27px rgba(0,0,0,.14);
+  transition:box-shadow .25s ease,background .25s ease;
+}
+.nexus-page .nx4-footnotes > div:hover {
+  background:linear-gradient(155deg,rgba(15,60,82,.81),rgba(5,26,41,.9)) padding-box,
+             linear-gradient(115deg,rgba(175,244,255,.85),rgba(35,149,191,.34) 62%,rgba(252,207,146,.72)) border-box;
+  box-shadow:inset 0 1px rgba(215,252,255,.21),0 0 19px rgba(21,190,233,.13),0 12px 27px rgba(0,0,0,.19);
+}
+@media (prefers-reduced-motion:reduce) {
+  .nexus-page .nx4-tab,.nexus-page .nx4-tab::before,.nexus-page .nx4-footnotes > div {transition:none!important}
+}
+
+
+/* NEXUS SECTION 05 / CUSTOM DEPLOYMENT / V1 */
+.nexus-page .nx5-section {
+  position:relative;isolation:isolate;overflow:hidden;color:#f3faff;
+  padding:94px 0 102px;
+  background:
+    radial-gradient(ellipse 46% 67% at -8% 84%,rgba(114,37,55,.18),transparent 80%),
+    radial-gradient(ellipse 49% 68% at 105% 25%,rgba(0,106,168,.13),transparent 84%),
+    linear-gradient(140deg,#020b16 0%,#051525 55%,#020b16 100%);
+}
+.nexus-page .nx5-wrap {width:min(1160px,calc(100% - 60px));max-width:none;margin:auto;position:relative;z-index:1}
+.nexus-page .nx5-head {text-align:center;max-width:930px;margin:0 auto 43px}
+.nexus-page .nx5-kicker {display:flex;gap:14px;justify-content:center;align-items:center;margin:0 0 23px;font-size:11px;font-weight:800;line-height:1.4;letter-spacing:.25em;color:#73eaff}
+.nexus-page .nx5-kicker span {width:38px;height:1px;background:linear-gradient(90deg,#27dcfa,#f6bc77)}
+.nexus-page .nx5-head h2 {margin:0;color:#f3faff;font-weight:800;line-height:1.07;letter-spacing:-.055em;font-size:clamp(2.35rem,4.5vw,4.8rem)}
+.nexus-page .nx5-head h2 em {font-style:normal;display:block;background:linear-gradient(93deg,#b4f8ff 0%,#60e1f9 49%,#83d8ec 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nexus-page .nx5-head>p:last-child {font-size:clamp(15px,1.3vw,18px);line-height:1.76;color:#b1c8d7;max-width:735px;margin:22px auto 0}
+.nexus-page .nx5-stage {position:relative;margin:0 auto;padding:2px;border-radius:28px;isolation:isolate;
+  background:linear-gradient(110deg,#b7f8ff 0%,#30d4f4 12%,#116b98 34%,#0b2e49 61%,#e2a45f 85%,#fff0c7 96%,#ffbf6d 100%);
+  box-shadow:0 0 14px rgba(35,214,255,.35),0 0 48px rgba(25,175,218,.14),0 26px 90px rgba(0,0,0,.58)}
+.nexus-page .nx5-stage::before {content:"";position:absolute;z-index:-1;inset:-24px -16px -30px;pointer-events:none;
+  background:radial-gradient(ellipse at 10% 38%,rgba(41,221,255,.19),transparent 46%),radial-gradient(ellipse at 94% 52%,rgba(241,169,80,.19),transparent 43%);filter:blur(27px)}
+.nexus-page .nx5-stage::after {content:"";position:absolute;pointer-events:none;z-index:-1;left:8%;right:8%;height:48px;bottom:-41px;
+  background:linear-gradient(90deg,transparent,rgba(0,194,244,.26) 17%,rgba(58,235,255,.3) 41%,rgba(26,112,175,.12) 63%,rgba(246,173,80,.32) 88%,transparent);
+  border-radius:50%;filter:blur(16px)}
+.nexus-page .nx5-card {position:relative;overflow:hidden;border-radius:26px;background:
+  radial-gradient(ellipse 60% 100% at 99% 4%,rgba(26,106,140,.16),transparent 85%),
+  radial-gradient(ellipse 54% 70% at -3% 0%,rgba(3,122,184,.2),transparent 80%),
+  linear-gradient(144deg,#061c31 0%,#04121f 55%,#061521 100%);
+  box-shadow:inset 0 1px rgba(236,253,255,.5),inset 0 0 70px rgba(16,114,157,.075)}
+.nexus-page .nx5-card::before {content:"";position:absolute;inset:0 0 auto;height:42%;pointer-events:none;opacity:.9;
+  background:linear-gradient(176deg,rgba(169,244,255,.135),rgba(42,143,180,.04) 37%,transparent 84%);
+  clip-path:ellipse(74% 90% at 50% -46%)}
+.nexus-page .nx5-top {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:25px 35px 0;position:relative;z-index:2}
+.nexus-page .nx5-monogram {display:flex;align-items:center;gap:12px;letter-spacing:.25em;font-size:12px;font-weight:800;color:#e8faff}
+.nexus-page .nx5-monogram svg {display:block;width:38px;height:23px;fill:none;stroke:#79ecff;stroke-width:1.8;filter:drop-shadow(0 0 8px rgba(35,218,255,.55))}
+.nexus-page .nx5-status {font-size:10px;font-weight:750;letter-spacing:.2em;color:#85c3d6;white-space:nowrap}
+.nexus-page .nx5-status b {color:#f5c184;font-weight:800}
+.nexus-page .nx5-content {display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.95fr);gap:42px;min-height:385px;align-items:center;padding:30px 55px 48px;position:relative;z-index:1}
+.nexus-page .nx5-copy {min-width:0}
+.nexus-page .nx5-eyebrow {font-size:11px;font-weight:850;letter-spacing:.22em;color:#6de8f8;margin:0 0 18px}
+.nexus-page .nx5-copy h3 {font-size:clamp(1.95rem,3vw,3.25rem);font-weight:780;line-height:1.1;letter-spacing:-.045em;color:#f3fbff;margin:0 0 19px;max-width:520px}
+.nexus-page .nx5-copy h3 em {font-style:normal;color:#7be8f7}
+.nexus-page .nx5-copy>p:not(.nx5-eyebrow) {font-size:15px;line-height:1.82;color:#b7cfdb;margin:0;max-width:480px}
+.nexus-page .nx5-actions {display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:30px}
+.nexus-page .nx5-cta {display:inline-flex;min-height:52px;align-items:center;justify-content:center;gap:19px;padding:14px 20px;border:1px solid #c4fbff;border-radius:9px;
+  background:linear-gradient(120deg,#c8fbff,#76eaff 65%,#36d8f5);color:#022237!important;font-size:14px;font-weight:850;text-decoration:none!important;
+  box-shadow:inset 0 1px #fff,0 0 19px rgba(50,214,249,.46),0 11px 28px rgba(9,161,208,.18);transition:box-shadow .25s ease,transform .25s ease}
+.nexus-page .nx5-cta:hover {transform:translateY(-2px);box-shadow:inset 0 1px #fff,0 0 28px rgba(64,222,253,.67),0 12px 36px rgba(9,161,208,.24)}
+.nexus-page .nx5-secondary {display:inline-flex;min-height:52px;align-items:center;padding:13px 15px;color:#c5eaf6;text-decoration:none!important;font-size:13px;font-weight:750;border-radius:8px;border:1px solid rgba(87,197,226,.28);background:rgba(3,20,34,.46)}
+.nexus-page .nx5-secondary:hover {color:#fff;border-color:rgba(140,235,255,.7)}
+.nexus-page .nx5-cta:focus-visible,.nexus-page .nx5-secondary:focus-visible {outline:3px solid #f4ce94;outline-offset:4px}
+/* The visual illustrates the commission journey only; not the private engine. */
+.nexus-page .nx5-visual {position:relative;min-height:310px;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.nexus-page .nx5-visual::before {content:"";position:absolute;width:min(100%,425px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(35,181,230,.16) 4%,rgba(9,82,131,.07) 39%,transparent 70%);filter:blur(13px)}
+.nexus-page .nx5-orbit {width:min(100%,430px);height:auto;overflow:visible;filter:drop-shadow(0 0 12px rgba(52,202,239,.14))}
+.nexus-page .nx5-disc {fill:#062337;stroke:#2082af;stroke-width:1.4}
+.nexus-page .nx5-ring {fill:none;stroke:#4cc9ed;stroke-opacity:.22;stroke-width:1}
+.nexus-page .nx5-infinity {fill:none;stroke:#8cedff;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 8px rgba(75,227,255,.85))}
+.nexus-page .nx5-visual-title {font-family:inherit;font-size:12px;letter-spacing:4px;font-weight:800;fill:#e8faff}
+.nexus-page .nx5-visual-subtitle {font-family:inherit;font-size:7.5px;letter-spacing:2.5px;font-weight:700;fill:#7fd6eb}
+.nexus-page .nx5-steps {position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;flex-direction:column;align-items:flex-end;padding:24px 0}
+.nexus-page .nx5-step {font-size:10px;font-weight:750;letter-spacing:.14em;color:#a3c9db;background:rgba(4,23,37,.8);border:1px solid rgba(76,177,207,.24);padding:9px 12px;border-radius:7px;backdrop-filter:blur(8px);box-shadow:inset 0 1px rgba(150,230,254,.04)}
+.nexus-page .nx5-step b {color:#6feaff;margin-right:7px}
+.nexus-page .nx5-step:nth-child(2) {align-self:flex-start}
+.nexus-page .nx5-step:nth-child(3) {border-color:rgba(231,167,102,.38)}
+.nexus-page .nx5-step:nth-child(3) b {color:#f3c188}
+.nexus-page .nx5-bottom {position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 34px 21px;border-top:1px solid rgba(89,205,239,.17);font-size:10px;font-weight:750;letter-spacing:.18em;color:#85bdd1}
+.nexus-page .nx5-bottom strong {font-size:10px;font-weight:750;letter-spacing:.16em;color:#f2bd80}
+.nexus-page .nx5-finish {text-align:center;margin:50px auto 0;color:#a1bdce;font-size:14px;line-height:1.6;max-width:900px}
+.nexus-page .nx5-finish strong {color:#e6f8ff}
+.nexus-page .nx5-finish::before {content:"";display:inline-block;width:43px;height:2px;background:linear-gradient(90deg,#39dfff,#f2b86e);margin:0 19px 4px 0}
+@media(max-width:900px) {.nexus-page .nx5-content {padding:32px 35px 44px;gap:20px}.nexus-page .nx5-copy h3{font-size:clamp(1.9rem,3.3vw,3rem)}.nexus-page .nx5-step {font-size:9px;padding:7px}}
+@media(max-width:700px) {
+  .nexus-page .nx5-section{padding:72px 0 80px}
+  .nexus-page .nx5-wrap{width:calc(100% - 32px)}
+  .nexus-page .nx5-head{margin-bottom:31px}
+  .nexus-page .nx5-head h2{font-size:clamp(2.1rem,8.1vw,3.2rem)}
+  .nexus-page .nx5-kicker{font-size:9px;letter-spacing:.16em;gap:8px}
+  .nexus-page .nx5-kicker span{width:23px}
+  .nexus-page .nx5-head>p:last-child{font-size:14px}
+  .nexus-page .nx5-top{padding:21px 19px 0}
+  .nexus-page .nx5-monogram{font-size:9px;gap:8px;letter-spacing:.16em}
+  .nexus-page .nx5-monogram svg{width:30px}
+  .nexus-page .nx5-status{font-size:8px;letter-spacing:.08em}
+  .nexus-page .nx5-content{grid-template-columns:1fr;padding:29px 21px 24px;gap:5px}
+  .nexus-page .nx5-copy h3{font-size:clamp(2rem,8vw,2.8rem)}
+  .nexus-page .nx5-copy>p:not(.nx5-eyebrow){font-size:14px}
+  .nexus-page .nx5-actions{margin-top:24px}
+  .nexus-page .nx5-cta,.nexus-page .nx5-secondary{width:100%;min-height:47px}
+  .nexus-page .nx5-visual{min-height:250px;max-width:430px;width:100%;margin:auto}
+  .nexus-page .nx5-steps{padding:14px 0}
+  .nexus-page .nx5-step{font-size:8px;letter-spacing:.07em}
+  .nexus-page .nx5-bottom{padding:15px 18px;gap:9px;font-size:8px;letter-spacing:.08em}
+  .nexus-page .nx5-bottom strong{font-size:8px;letter-spacing:.08em}
+  .nexus-page .nx5-finish{font-size:12px;margin-top:34px}
+}
+@media(max-width:380px){.nexus-page .nx5-status{display:none}.nexus-page .nx5-visual{min-height:220px}.nexus-page .nx5-step{padding:6px 7px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){.nexus-page .nx5-cta{transition:none}.nexus-page .nx5-cta:hover{transform:none}}
+
+
+/* NEXUS SECTION 05 / OPTICAL GLASS FINISH V2 */
+/* An independent optical treatment; no private-data or product-engine interaction. */
+.nexus-page .nx5-section {
+  background:
+    radial-gradient(ellipse 52% 48% at -14% 63%,rgba(18,82,120,.17),transparent 80%),
+    radial-gradient(ellipse 43% 55% at 110% 66%,rgba(129,65,40,.12),transparent 81%),
+    linear-gradient(143deg,#030d19 0%,#041321 50%,#020b15 100%);
+}
+.nexus-page .nx5-stage {
+  border-radius:30px;
+  padding:2px;
+  background:linear-gradient(117deg,
+    #d5fdff 0%, #6deeff 3%, #17c3f0 12%, #0d5179 30%,
+    #0c3253 53%, #37819b 71%, #f2be7a 88%, #ffebbd 95%, #ffbe68 100%);
+  box-shadow:
+    0 0 6px rgba(187,252,255,.85),
+    -4px 0 20px rgba(26,214,255,.30),
+    9px 0 28px rgba(246,174,91,.16),
+    0 0 58px rgba(0,165,221,.13),
+    0 30px 100px rgba(0,0,0,.66);
+}
+.nexus-page .nx5-stage::before {
+  inset:-20px -23px -50px;
+  background:
+    radial-gradient(ellipse 31% 50% at 3% 34%,rgba(55,215,252,.26),transparent 76%),
+    radial-gradient(ellipse 34% 56% at 99% 53%,rgba(246,165,74,.20),transparent 77%);
+  filter:blur(25px);
+  opacity:.84;
+}
+.nexus-page .nx5-stage::after {
+  left:6%;right:6%;bottom:-53px;height:72px;
+  background:
+    radial-gradient(ellipse at 28% 40%,rgba(14,225,255,.67),transparent 45%),
+    radial-gradient(ellipse at 73% 54%,rgba(20,180,241,.32),transparent 42%),
+    radial-gradient(ellipse at 96% 40%,rgba(248,171,75,.7),transparent 39%);
+  filter:blur(16px);
+  opacity:.86;
+}
+.nexus-page .nx5-card {
+  position:relative;
+  isolation:isolate;
+  border-radius:28px;
+  background:
+    radial-gradient(ellipse 40% 50% at -9% -16%,rgba(35,169,221,.29),transparent 85%),
+    radial-gradient(ellipse 35% 42% at 106% 4%,rgba(198,124,65,.15),transparent 83%),
+    radial-gradient(ellipse 57% 51% at 70% 72%,rgba(0,81,118,.09),transparent 83%),
+    linear-gradient(135deg,#08263a 0%,#041421 37%,#020b17 66%,#051622 100%);
+  box-shadow:
+    inset 0 2px 1px rgba(228,253,255,.42),
+    inset 0 9px 35px rgba(72,217,249,.085),
+    inset 0 -26px 55px rgba(0,6,15,.83),
+    inset -14px 0 35px rgba(224,147,75,.045),
+    0 0 0 1px rgba(5,22,38,.38);
+}
+.nexus-page .nx5-card::before {
+  z-index:0;
+  height:55%;
+  opacity:.85;
+  background:linear-gradient(176deg,
+    rgba(146,236,255,.24) 0%,rgba(19,110,157,.10) 26%,rgba(7,45,75,.028) 48%,transparent 72%);
+  clip-path:ellipse(78% 105% at 50% -60%);
+}
+.nexus-page .nx5-card::after {
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  z-index:0;
+  inset:16px 19px auto;
+  height:57%;
+  border-radius:50% 50% 20% 20%/85% 85% 10% 10%;
+  border-top:1px solid rgba(170,248,255,.34);
+  border-left:1px solid rgba(85,211,247,.13);
+  border-right:1px solid rgba(251,197,137,.13);
+  box-shadow:0 -4px 25px rgba(60,180,235,.08),inset 0 9px 18px rgba(6,119,171,.055);
+  mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 40%,transparent 74%);
+}
+.nexus-page .nx5-prism {
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  border-radius:inherit;
+  background:
+    radial-gradient(ellipse 35% 27% at 1% 0%,rgba(107,236,255,.26),transparent 76%),
+    radial-gradient(ellipse 29% 21% at 98% 1%,rgba(254,187,102,.14),transparent 83%),
+    radial-gradient(ellipse 18% 16% at 50% 100%,rgba(29,224,255,.17),transparent 85%),
+    linear-gradient(98deg,transparent 83%,rgba(255,203,124,.017) 92%,transparent 100%);
+}
+.nexus-page .nx5-prism::before {
+  content:"";position:absolute;inset:8px auto 10px 8px;width:2px;border-radius:2px;
+  background:linear-gradient(180deg,rgba(197,251,255,.78),rgba(40,219,249,.26) 29%,transparent 72%,rgba(75,225,252,.72));
+  box-shadow:0 0 12px rgba(34,220,255,.55);
+}
+.nexus-page .nx5-prism::after {
+  content:"";position:absolute;inset:9px 7px 9px auto;width:2px;border-radius:2px;
+  background:linear-gradient(180deg,rgba(255,225,168,.8),rgba(253,189,99,.11) 35%,transparent 70%,rgba(255,176,77,.72));
+  box-shadow:0 0 13px rgba(250,169,73,.57);
+}
+.nexus-page .nx5-top,.nexus-page .nx5-content,.nexus-page .nx5-bottom {z-index:2}
+.nexus-page .nx5-top {border-bottom:1px solid rgba(92,190,222,.095);padding-bottom:19px}
+.nexus-page .nx5-content {min-height:395px}
+.nexus-page .nx5-copy h3 {text-shadow:0 2px 20px rgba(6,14,26,.72)}
+.nexus-page .nx5-visual {filter:drop-shadow(0 0 13px rgba(21,167,222,.12))}
+.nexus-page .nx5-visual::before {
+  width:min(100%,470px);
+  background:radial-gradient(circle,
+    rgba(61,214,254,.25) 0%, rgba(16,111,166,.13) 25%,
+    rgba(5,56,99,.09) 42%,transparent 71%);
+  filter:blur(20px);
+}
+.nexus-page .nx5-visual::after {
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:68%;height:20px;bottom:3px;left:16%;
+  background:radial-gradient(ellipse,rgba(67,236,255,.59),rgba(27,150,219,.17) 38%,transparent 75%);
+  filter:blur(11px);
+}
+.nexus-page .nx5-orbit {filter:drop-shadow(0 0 18px rgba(54,216,255,.24))}
+.nexus-page .nx5-disc {
+  fill:url(#nx5-core-grad);
+  stroke:#78e7ff;
+  stroke-width:1.7;
+  filter:drop-shadow(0 0 8px rgba(45,211,250,.46));
+}
+.nexus-page .nx5-ring {stroke:#7ee8ff;stroke-opacity:.46}
+.nexus-page .nx5-infinity {
+  stroke:#ddfcff;stroke-width:4.7;
+  filter:drop-shadow(0 0 3px rgba(255,255,255,.63)) drop-shadow(0 0 11px rgba(46,219,255,.9));
+}
+.nexus-page .nx5-step {
+  background:linear-gradient(130deg,rgba(8,48,69,.87),rgba(4,19,32,.86));
+  border-color:rgba(93,214,244,.36);
+  box-shadow:inset 0 1px rgba(166,247,255,.2),0 0 11px rgba(34,171,214,.08);
+}
+.nexus-page .nx5-step:nth-child(3) {border-color:rgba(243,173,104,.47)}
+.nexus-page .nx5-bottom {
+  background:linear-gradient(180deg,rgba(1,12,23,.18),rgba(0,7,18,.48));
+  border-top-color:rgba(112,216,249,.24);
+}
+@media(max-width:700px){
+  .nexus-page .nx5-card::after{inset:13px 11px auto;height:42%}
+  .nexus-page .nx5-top{padding-bottom:10px}
+  .nexus-page .nx5-content{min-height:0}
+  .nexus-page .nx5-stage::after{bottom:-37px;height:49px}
+}
+@media(prefers-reduced-motion:reduce){
+  .nexus-page .nx5-prism{animation:none}
+}
+
+</style>
+</head>
+<body class="nexus-page">
+  <header class="nx6-header">
+  <div class="wrap nx6-navigation">
+    <a class="nx6-brand" href="nexus.html" aria-label="Mythos Nexus home">
+      <svg class="nx6-brand-mark" viewBox="0 0 48 27" aria-hidden="true">
+        <path d="M24 13.5 C14 1 2 3 2 13.5 C2 24 14 26 24 13.5 C34 1 46 3 46 13.5 C46 24 34 26 24 13.5 Z"
+          fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+      <span>MYTHOS NEXUS</span>
+    </a>
+    <nav class="nx6-navlinks" aria-label="Nexus page navigation">
+      <a href="#product" aria-current="page">Product</a>
+      <a href="#architecture">Architecture</a>
+      <a href="deploy.html?track=nexus">Deployment</a>
+      <a href="index.html">Fringeline Studios</a>
+      <a class="nx6-nav-cta" href="deploy.html?track=nexus">Discuss Deployment</a>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="nx-hero nx6-hero" id="product" aria-labelledby="nx6-headline">
+  <div class="wrap nx6-wrap">
+    <div class="nx6-intro">
+      <h1 id="nx6-headline">Meet Mythos Nexus —<span>A Private AI Knowledge System.</span></h1>
+      <p>A customizable private AI knowledge system designed to transform fragmented records into accessible, connected organizational intelligence.</p>
+      <div class="nx6-actions">
+        <a class="nx6-action-main" href="deploy.html?track=nexus">Discuss a Nexus Deployment <span aria-hidden="true">→</span></a>
+        <a class="nx6-action-secondary" href="#architecture">Explore the Architecture</a>
+      </div>
+    </div>
+
+    <div class="nx10-device" aria-label="Mythos Nexus cinematic optical intelligence core">
+      <img class="nx10-glass" src="nexus_reference_finish_v10.png"
+           width="1100" height="532" decoding="async" fetchpriority="high"
+           alt="Sculpted dark sapphire intelligence panel with cyan and amber illuminated edges, a luminous infinity circuit and reflections across a glass surface." />
+      <svg class="nx10-motion" viewBox="0 0 1100 532" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <path id="nx10-orbit" d="M550 255
+                C478 191 405 149 322 158
+                C240 158 195 197 196 254
+                C195 310 253 355 329 353
+                C421 354 477 318 550 255
+                C628 185 694 152 762 157
+                C846 158 881 206 880 258
+                C879 316 825 351 762 353
+                C679 350 615 321 550 255 Z" />
+          <radialGradient id="nx10-light">
+            <stop offset="0" stop-color="#ffffff" />
+            <stop offset=".22" stop-color="#fcffff" />
+            <stop offset=".43" stop-color="#8aefff" stop-opacity=".91" />
+            <stop offset=".78" stop-color="#1cdaff" stop-opacity=".33" />
+            <stop offset="1" stop-color="#00baff" stop-opacity="0" />
+          </radialGradient>
+          <filter id="nx10-soft" x="-200%" y="-300%" width="500%" height="700%">
+            <feGaussianBlur stdDeviation="5" />
+          </filter>
+        </defs>
+        <!-- Motion overlays the approved reference artwork. No extra synthetic glass. -->
+        <g class="nx10-orbs">
+          <g><animateMotion dur="10.8s" begin="0s" repeatCount="indefinite" rotate="auto"><mpath href="#nx10-orbit"/></animateMotion>
+            <ellipse cx="-13" cy="0" rx="22" ry="5" fill="#1beaff" opacity=".46" filter="url(#nx10-soft)"/>
+            <circle r="22" fill="url(#nx10-light)"/><circle r="8" fill="#bbfaff" opacity=".55"/><circle r="4.6" fill="#fff"/>
+          </g>
+          <g><animateMotion dur="10.8s" begin="-3.6s" repeatCount="indefinite" rotate="auto"><mpath href="#nx10-orbit"/></animateMotion>
+            <ellipse cx="-13" cy="0" rx="22" ry="5" fill="#1beaff" opacity=".46" filter="url(#nx10-soft)"/>
+            <circle r="22" fill="url(#nx10-light)"/><circle r="8" fill="#bbfaff" opacity=".55"/><circle r="4.6" fill="#fff"/>
+          </g>
+          <g><animateMotion dur="10.8s" begin="-7.2s" repeatCount="indefinite" rotate="auto"><mpath href="#nx10-orbit"/></animateMotion>
+            <ellipse cx="-13" cy="0" rx="22" ry="5" fill="#1beaff" opacity=".46" filter="url(#nx10-soft)"/>
+            <circle r="22" fill="url(#nx10-light)"/><circle r="8" fill="#bbfaff" opacity=".55"/><circle r="4.6" fill="#fff"/>
+          </g>
+        </g>
+        <g class="nx10-reduced-orbs">
+          <circle cx="410" cy="172" r="9" fill="#dcffff"/>
+          <circle cx="435" cy="325" r="9" fill="#dcffff"/>
+          <circle cx="880" cy="260" r="9" fill="#dcffff"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+    <!-- NEXUS SECTION TWO / DISCONNECTED KNOWLEDGE V1 -->
+<!-- NEXUS CONNECTED KNOWLEDGE / SECTION 02 / V1 -->
+<section class="nx-section nxck-section" id="challenge" aria-labelledby="nxck-heading">
+  <div class="nxck-container">
+    <p class="nxck-kicker"><span aria-hidden="true"></span>02 / CONNECTED KNOWLEDGE<span aria-hidden="true"></span></p>
+    <h2 class="nxck-heading" id="nxck-heading">Turn scattered information into
+      <span>connected organizational intelligence.</span></h2>
+    <p class="nxck-deck">Unify your documents, conversations, and project knowledge with semantic retrieval that understands context, meaning, and the bigger picture.</p>
+
+    <figure class="nxck-desktop-network">
+      <img src="nexus_connected_knowledge_card.png" width="1215" height="537"
+           loading="lazy" decoding="async"
+           alt="Illustrative Mythos Nexus knowledge network: documents, conversations, projects, and systems connect to an intelligence hub, supporting semantic search, contextual answers, faster decisions, and organizational impact.">
+      <figcaption class="nxck-visually-hidden">Concept illustration; not a live system or a display of private information.</figcaption>
+    </figure>
+
+    <div class="nxck-mobile-network" aria-label="Illustrative connected knowledge network">
+      <div class="nxck-mobile-top"><strong>MYTHOS NEXUS</strong><span>KNOWLEDGE NETWORK</span></div>
+      <p class="nxck-mobile-subtitle">Your knowledge sources</p>
+      <div class="nxck-source-grid">
+        <span>Documents</span><span>Conversations</span>
+        <span>Projects</span><span>Systems</span>
+      </div>
+      <div class="nxck-mobile-globe">
+        <img src="nexus_connected_knowledge_globe.png" width="303" height="305"
+             loading="lazy" decoding="async" alt="" aria-hidden="true">
+        <span>CONNECTED KNOWLEDGE</span>
+      </div>
+      <p class="nxck-mobile-subtitle">What becomes possible</p>
+      <div class="nxck-outcome-grid">
+        <span>Semantic Search</span><span>Contextual Answers</span>
+        <span>Faster Decisions</span><span>Organizational Impact</span>
+      </div>
+      <p class="nxck-mobile-foot">ILLUSTRATIVE / PRIVATE INTELLIGENCE</p>
+    </div>
+
+    <div class="nxck-benefits" aria-label="Nexus knowledge advantages">
+      <div class="nxck-benefit">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 18c-5-7-14-10-14-1 0 9 9 6 14 1 5-5 14-8 14 0 0 9-9 6-14 0Z"/></svg>
+        <div><h3>Unified Knowledge</h3><p>Bring your information together.</p></div>
+      </div>
+      <div class="nxck-benefit">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><path d="m5 12 13-7 13 7-13 7L5 12Zm0 7 13 7 13-7M5 26l13 6 13-6"/></svg>
+        <div><h3>Semantic Understanding</h3><p>Go beyond keywords to true meaning.</p></div>
+      </div>
+      <div class="nxck-benefit">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3C19.5 13 23 16.5 33 18c-10 1.5-13.5 5-15 15C16.5 23 13 19.5 3 18 13 16.5 16.5 13 18 3Z"/></svg>
+        <div><h3>Real Organizational Leverage</h3><p>The right knowledge, in context, for real impact.</p></div>
+      </div>
+    </div>
+    <p class="nxck-closing"><i class="nxck-closing-rule" aria-hidden="true"></i><span class="nxck-closing-text">A connected knowledge <strong>foundation for a more capable, faster, and aligned organization.</strong></span></p>
+  </div>
+</section>
+
+    <!-- NEXUS ARCHITECTURE EXPERIENCE / SECTION 03 / V1 -->
+<!-- NEXUS INTERACTIVE ARCHITECTURE / SECTION 03 / V2 -->
+<section class="nx-section nx3i-section" id="architecture" aria-labelledby="nx3i-heading" data-active="capture">
+  <div class="nx3i-container">
+    <div class="nx3i-grid">
+      <div class="nx3i-copy">
+        <p class="nx3i-kicker"><span aria-hidden="true"></span>03 / THE NEXUS APPROACH</p>
+        <h2 id="nx3i-heading">A private intelligence environment. <em>Configured around you.</em></h2>
+        <p class="nx3i-lead">Your organization shouldn't have to change the way it thinks just to find what it knows. Mythos Nexus is shaped around your information, priorities, and working world.</p>
+        <div class="nx3i-matrix" aria-label="Explore the four stages of the Nexus experience">
+          <div class="nx3i-item is-active" data-stage="capture">
+            <h3><button type="button" class="nx3i-trigger" id="nx3i-btn-capture" data-stage="capture" aria-expanded="true" aria-controls="nx3i-panel-capture">
+              <span class="nx3i-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 16 24 8l16 8-16 8-16-8Zm0 8 16 8 16-8M8 32l16 8 16-8"/></svg></span>
+              <span class="nx3i-main"><strong>Capture</strong><small>Bring information from across your organization into a unified, private environment.</small></span>
+              <svg class="nx3i-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+            </button></h3>
+            <div class="nx3i-detail" id="nx3i-panel-capture" role="region" aria-labelledby="nx3i-btn-capture"><p>Bring the sources that matter—documents, conversations, projects, and systems—into a more connected knowledge experience.</p></div>
+          </div>
+          <div class="nx3i-item" data-stage="index">
+            <h3><button type="button" class="nx3i-trigger" id="nx3i-btn-index" data-stage="index" aria-expanded="false" aria-controls="nx3i-panel-index">
+              <span class="nx3i-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="12" rx="15" ry="6"/><path d="M9 12v23c0 3.3 6.7 6 15 6s15-2.7 15-6V12M9 23c0 3.3 6.7 6 15 6s15-2.7 15-6"/></svg></span>
+              <span class="nx3i-main"><strong>Index</strong><small>Bring structure and useful context to accumulated knowledge.</small></span>
+              <svg class="nx3i-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+            </button></h3>
+            <div class="nx3i-detail" id="nx3i-panel-index" role="region" aria-labelledby="nx3i-btn-index" hidden><p>Make information easier to navigate, relate, and revisit—without expecting people to remember where every detail lives.</p></div>
+          </div>
+          <div class="nx3i-item" data-stage="retrieve">
+            <h3><button type="button" class="nx3i-trigger" id="nx3i-btn-retrieve" data-stage="retrieve" aria-expanded="false" aria-controls="nx3i-panel-retrieve">
+              <span class="nx3i-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="12"/><path d="m30 30 11 11"/></svg></span>
+              <span class="nx3i-main"><strong>Retrieve</strong><small>Find the right knowledge, in the right context, when you need it.</small></span>
+              <svg class="nx3i-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+            </button></h3>
+            <div class="nx3i-detail" id="nx3i-panel-retrieve" role="region" aria-labelledby="nx3i-btn-retrieve" hidden><p>Move beyond remembering filenames. Explore relevant information and connections in the context of the question you're asking.</p></div>
+          </div>
+          <div class="nx3i-item" data-stage="command">
+            <h3><button type="button" class="nx3i-trigger" id="nx3i-btn-command" data-stage="command" aria-expanded="false" aria-controls="nx3i-panel-command">
+              <span class="nx3i-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M26 4 10 28h13l-2 16 18-26H26z"/></svg></span>
+              <span class="nx3i-main"><strong>Command</strong><small>Put useful knowledge within reach of your next decision or project.</small></span>
+              <svg class="nx3i-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+            </button></h3>
+            <div class="nx3i-detail" id="nx3i-panel-command" role="region" aria-labelledby="nx3i-btn-command" hidden><p>Carry valuable context into the work that comes next, with an experience configured around your goals and routines.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nx3i-display">
+        <div class="nx3i-artwork" aria-label="Illustrative four-layer glass architecture: Capture, Index, Retrieve and Command. Selecting a step illuminates its corresponding layer.">
+          <img src="nexus_architecture_four_layers_v2.png" width="877" height="763" loading="lazy" decoding="async" alt="Mythos Nexus four illuminated sapphire-glass layers with cyan connections, warm amber edge lighting and reflective ground."/>
+          <svg class="nx3i-overlay" viewBox="0 0 877 763" preserveAspectRatio="none" aria-hidden="true">
+            <g class="nx3i-glass-beam is-on" data-stage="capture"><path class="nx3i-beam-soft" d="M113 161L709 123Q726 120 739 134L807 193Q831 213 805 225L114 275Q91 278 97 253Z"/><path class="nx3i-beam-line" d="M113 161L709 123Q726 120 739 134L807 193"/></g>
+            <g class="nx3i-glass-beam" data-stage="index"><path class="nx3i-beam-soft" d="M156 292L710 248Q733 245 751 263L817 322Q828 339 801 349L133 387Q100 394 107 370Z"/><path class="nx3i-beam-line" d="M156 292L710 248Q733 245 751 263L817 322"/></g>
+            <g class="nx3i-glass-beam" data-stage="retrieve"><path class="nx3i-beam-soft" d="M161 399L707 367Q729 364 745 381L815 444Q830 463 805 472L133 503Q100 508 109 484Z"/><path class="nx3i-beam-line" d="M161 399L707 367Q729 364 745 381L815 444"/></g>
+            <g class="nx3i-glass-beam" data-stage="command"><path class="nx3i-beam-soft" d="M170 515L709 484Q733 480 748 497L814 561Q830 578 803 586L133 617Q99 621 102 589Z"/><path class="nx3i-beam-line" d="M170 515L709 484Q733 480 748 497L814 561"/></g>
+          </svg>
+          <button class="nx3i-hotspot" type="button" data-stage="capture" aria-label="Show Capture architecture stage"></button>
+          <button class="nx3i-hotspot" type="button" data-stage="index" aria-label="Show Index architecture stage"></button>
+          <button class="nx3i-hotspot" type="button" data-stage="retrieve" aria-label="Show Retrieve architecture stage"></button>
+          <button class="nx3i-hotspot" type="button" data-stage="command" aria-label="Show Command architecture stage"></button>
+        </div>
+        <p class="nx3i-live" aria-live="polite" aria-atomic="true"><span class="nx3i-live-dot" aria-hidden="true"></span>ILLUMINATED LAYER <strong id="nx3i-live-name">01 / CAPTURE</strong></p>
+      </div>
+    </div>
+    <div class="nx3i-ending"><span class="nx3i-accent" aria-hidden="true"></span><p><strong>Purpose-built, not one-size-fits-all.</strong> The experience adapts to the work—not the other way around.</p><span class="nx3i-page-index">03 / 05</span></div>
+  </div>
+</section>
+
+    <!-- NEXUS SECTION 04 / CAPABILITY SHOWCASE / V1 -->
+<section class="nx-section nx4-section" id="capabilities" aria-labelledby="nx4-heading" data-view="locate">
+  <div class="nx4-container">
+    <div class="nx4-head">
+      <p class="nx4-kicker"><span aria-hidden="true"></span>04 / CORE CAPABILITIES</p>
+      <h2 id="nx4-heading">Knowledge is only powerful <em>when you can use it.</em></h2>
+      <p class="nx4-intro">Ask better questions. Reconnect the reasoning. Move forward with the context that matters—without digging through scattered information.</p>
+    </div>
+
+    <div class="nx4-device-wrap">
+      <div class="nx4-device">
+        <div class="nx4-device-top">
+          <div class="nx4-brand"><svg aria-hidden="true" viewBox="0 0 54 26"><path d="M27 13C18-1 2-2 2 13s16 14 25 0C36-1 52-2 52 13s-16 14-25 0Z"/></svg><span>MYTHOS NEXUS</span><i></i><span>CAPABILITY CONSOLE</span></div>
+          <span class="nx4-demo-label"><span aria-hidden="true"></span>ILLUSTRATIVE PREVIEW</span>
+        </div>
+
+        <div class="nx4-selector" role="tablist" aria-label="Explore Nexus capabilities">
+          <button class="nx4-tab is-active" id="nx4-tab-locate" type="button" role="tab" aria-selected="true" aria-controls="nx4-demo" tabindex="0" data-view="locate">
+            <span class="nx4-tab-number">01 / DISCOVER</span><strong>Find what matters</strong><small>Recover the right information</small>
+          </button>
+          <button class="nx4-tab" id="nx4-tab-connect" type="button" role="tab" aria-selected="false" aria-controls="nx4-demo" tabindex="-1" data-view="connect">
+            <span class="nx4-tab-number">02 / UNDERSTAND</span><strong>Connect the context</strong><small>See the bigger picture</small>
+          </button>
+          <button class="nx4-tab" id="nx4-tab-resume" type="button" role="tab" aria-selected="false" aria-controls="nx4-demo" tabindex="-1" data-view="resume">
+            <span class="nx4-tab-number">03 / ACT</span><strong>Resume the work</strong><small>Bring decisions back into focus</small>
+          </button>
+        </div>
+
+        <div class="nx4-demo" id="nx4-demo" role="tabpanel" aria-labelledby="nx4-tab-locate" tabindex="0">
+          <div class="nx4-demomain">
+            <div class="nx4-query-head"><span class="nx4-symbol" aria-hidden="true"><svg viewBox="0 0 22 22"><circle cx="9" cy="9" r="5.3"/><path d="m13.2 13.2 5.6 5.6"/></svg></span>EXAMPLE QUESTION <span class="nx4-query-type" id="nx4-query-type">KNOWLEDGE DISCOVERY</span></div>
+            <h3 class="nx4-query" id="nx4-query">What did we decide about the autumn launch?</h3>
+            <div class="nx4-response">
+              <div class="nx4-response-heading"><span class="nx4-pulse" aria-hidden="true"></span><strong>CONTEXTUAL INSIGHT</strong><span>EXAMPLE OUTPUT</span></div>
+              <p id="nx4-answer">The team agreed to move the launch to mid-October, allowing time to complete the accessibility review before release.</p>
+            </div>
+            <div class="nx4-sources"><div class="nx4-sources-label"><span aria-hidden="true"></span>RELATED CONTEXT <span>ILLUSTRATIVE SOURCES</span></div>
+              <div class="nx4-source-items" id="nx4-sources"><span>Project notes</span><span>Meeting recap</span><span>Release plan</span></div>
+            </div>
+          </div>
+          <aside class="nx4-context" aria-label="Illustrative knowledge relationships">
+            <p>CONTEXT MAP <span>ILLUSTRATIVE</span></p>
+            <div class="nx4-network" aria-hidden="true">
+              <svg viewBox="0 0 250 220" preserveAspectRatio="xMidYMid meet">
+                <defs><radialGradient id="nx4-corefill"><stop stop-color="#134d70"/><stop offset=".8" stop-color="#072339"/><stop offset="1" stop-color="#051522"/></radialGradient></defs>
+                <circle cx="125" cy="112" r="88" fill="none" stroke="#3abce2" stroke-width=".75" opacity=".13" stroke-dasharray="3 6"/>
+                <circle cx="125" cy="112" r="62" fill="none" stroke="#3abce2" stroke-width=".7" opacity=".17"/>
+                <g fill="none" stroke="#6cdef8" stroke-width="1.3" stroke-opacity=".55">
+                  <path d="M125 112 41 64M125 112 204 66M125 112 45 164M125 112 211 167"/>
+                  <path d="M41 64 204 66M45 164 211 167" stroke-opacity=".18"/>
+                </g>
+                <g fill="#71eaff"><circle cx="41" cy="64" r="3"/><circle cx="204" cy="66" r="3"/><circle cx="45" cy="164" r="3"/><circle cx="211" cy="167" r="3"/></g>
+                <circle cx="125" cy="112" r="39" fill="url(#nx4-corefill)" stroke="#7be9ff" stroke-width="1.4"/>
+                <circle cx="125" cy="112" r="44" fill="none" stroke="#17d2f2" opacity=".17" stroke-width="4"/>
+                <path d="M125 109c-8-13-23-12-23 2s15 13 23 1c8-12 23-13 23 1s-15 13-23-1" fill="none" stroke="#a8f7ff" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="nx4-context-foot"><span class="nx4-context-dot" aria-hidden="true"></span><span id="nx4-context-label">Relevant information, connected.</span></p>
+          </aside>
+        </div>
+        <div class="nx4-device-bottom"><span>PRIVATE KNOWLEDGE / PRACTICAL CLARITY</span><span>NO LIVE DATA <i aria-hidden="true"></i> 04 / 05</span></div>
+      </div>
+    </div>
+
+    <div class="nx4-footnotes" aria-label="What Nexus can make possible">
+      <div><span class="nx4-footicon" aria-hidden="true">01</span><h3>Less searching</h3><p>Spend less time remembering where answers live.</p></div>
+      <div><span class="nx4-footicon" aria-hidden="true">02</span><h3>More continuity</h3><p>Keep useful context close to the work it informs.</p></div>
+      <div><span class="nx4-footicon" aria-hidden="true">03</span><h3>Greater clarity</h3><p>Turn scattered records into a more navigable picture.</p></div>
+    </div>
+    <div class="nx4-endline"><span class="nx4-endbar" aria-hidden="true"></span><p><strong>Find it. Understand it. Build on it.</strong> Intelligence belongs where decisions happen.</p><a href="deploy.html?track=nexus">Discuss your use case <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+
+
+
+<section class="nx5-section" id="deployment" aria-labelledby="nx5-heading">
+  <div class="nx5-wrap">
+    <div class="nx5-head">
+      <p class="nx5-kicker"><span aria-hidden="true"></span>05 / CUSTOM DEPLOYMENT<span aria-hidden="true"></span></p>
+      <h2 id="nx5-heading">Your knowledge deserves<br><em>its own command center.</em></h2>
+      <p>Every organization works differently. Mythos Nexus can be configured around the information, questions, and workflows that matter most to yours.</p>
+    </div>
+    <div class="nx5-stage">
+      <div class="nx5-card">
+        <div class="nx5-prism" aria-hidden="true"></div>
+        <div class="nx5-top">
+          <div class="nx5-monogram"><svg viewBox="0 0 54 27" aria-hidden="true"><path d="M27 13.5C18-1 2-1 2 13.5s16 14.5 25 0C36-1 52-1 52 13.5S36 28 27 13.5Z"/></svg>MYTHOS NEXUS</div>
+          <span class="nx5-status">CUSTOM <b>//</b> PRIVATE INTELLIGENCE</span>
+        </div>
+        <div class="nx5-content">
+          <div class="nx5-copy">
+            <p class="nx5-eyebrow">BUILT AROUND YOUR WORLD</p>
+            <h3>From scattered knowledge to <em>a system that fits.</em></h3>
+            <p>Tell us what you need to connect, search, and understand. We'll explore the right Nexus deployment for your environment—without asking you to adopt a one-size-fits-all system.</p>
+            <div class="nx5-actions">
+              <a class="nx5-cta" href="deploy.html?track=nexus">Discuss a Nexus Deployment <span aria-hidden="true">↗</span></a>
+              <a class="nx5-secondary" href="#architecture">Review the architecture</a>
+            </div>
+          </div>
+          <div class="nx5-visual" aria-label="Illustration of a personalized Nexus deployment journey">
+            <svg class="nx5-orbit" viewBox="0 0 430 320" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="nx5-core-grad"><stop stop-color="#0e5270"/><stop offset=".65" stop-color="#062f4a"/><stop offset="1" stop-color="#051525"/></radialGradient>
+                <linearGradient id="nx5-ring-grad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#baf8ff"/><stop offset=".5" stop-color="#1e91c0"/><stop offset="1" stop-color="#f5c18c"/></linearGradient>
+              </defs>
+              <ellipse cx="215" cy="160" rx="177" ry="107" fill="none" stroke="#4dceef" stroke-width=".7" opacity=".2" transform="rotate(-28 215 160)"/>
+              <ellipse cx="215" cy="160" rx="177" ry="107" fill="none" stroke="#ecbc82" stroke-width=".7" opacity=".17" transform="rotate(28 215 160)"/>
+              <circle cx="215" cy="160" r="116" fill="none" stroke="url(#nx5-ring-grad)" stroke-width="1.15" opacity=".6" stroke-dasharray="3 7"/>
+              <circle cx="215" cy="160" r="97" class="nx5-ring"/>
+              <circle cx="215" cy="160" r="76" class="nx5-disc" fill="url(#nx5-core-grad)"/>
+              <path class="nx5-infinity" d="M215 149C202 126 176 128 176 149s26 23 39 0c13-23 39-21 39 0s-26 23-39 0"/>
+              <text x="215" y="187" text-anchor="middle" class="nx5-visual-title">NEXUS</text>
+              <text x="215" y="202" text-anchor="middle" class="nx5-visual-subtitle">CUSTOM ENVIRONMENT</text>
+              <g fill="#a6faff"><circle cx="113" cy="84" r="3.5"/><circle cx="325" cy="225" r="3.5"/></g>
+              <circle cx="319" cy="76" r="3" fill="#ffce91"/>
+              <path d="M116 84L149 108 M320 76L285 109 M325 225L294 211" fill="none" stroke="#7fdcec" stroke-opacity=".45" stroke-width="1"/>
+            </svg>
+            <div class="nx5-steps" aria-hidden="true">
+              <span class="nx5-step"><b>01</b> EXPLORE THE FIT</span>
+              <span class="nx5-step"><b>02</b> DEFINE THE SCOPE</span>
+              <span class="nx5-step"><b>03</b> PLAN YOUR DEPLOYMENT</span>
+            </div>
+          </div>
+        </div>
+        <div class="nx5-bottom"><span>PRIVATE KNOWLEDGE / CUSTOM CONFIGURATION</span><strong>YOUR INFORMATION. YOUR DIRECTION.</strong></div>
+      </div>
+    </div>
+    <p class="nx5-finish"><strong>Stop searching for what your organization already knows.</strong> Start building with it.</p>
+  </div>
+</section>
+
+</main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>&copy; 2026 Fringeline Studios — Finding Misplaced Value at the Edge.</div>
+      <div>Oregon Coast &amp; Remote</div>
+    </div>
+  </footer>
+<script id="nx3i-interactive-controller">
+/* NEXUS INTERACTIVE ARCHITECTURE / SECTION 03 / V2 */
+(() => {
+  const root = document.querySelector('#architecture.nx3i-section');
+  if (!root) return;
+  const buttons = [...root.querySelectorAll('.nx3i-trigger')];
+  const hotspots = [...root.querySelectorAll('.nx3i-hotspot')];
+  const overlays = [...root.querySelectorAll('.nx3i-glass-beam')];
+  const live = root.querySelector('#nx3i-live-name');
+  const names = {capture:'01 / CAPTURE', index:'02 / INDEX', retrieve:'03 / RETRIEVE', command:'04 / COMMAND'};
+  function activate(key) {
+    if (!Object.hasOwn(names,key)) return;
+    root.dataset.active = key;
+    for (const button of buttons) {
+      const on = button.dataset.stage === key;
+      button.setAttribute('aria-expanded',String(on));
+      button.closest('.nx3i-item').classList.toggle('is-active',on);
+      const details = document.getElementById(button.getAttribute('aria-controls'));
+      if (details) details.hidden = !on;
+    }
+    for (const overlay of overlays) overlay.classList.toggle('is-on',overlay.dataset.stage===key);
+    if (live) live.textContent = names[key];
+  }
+  for (const button of buttons) {
+    button.addEventListener('click',() => activate(button.dataset.stage));
+    button.addEventListener('keydown',event => {
+      const i=buttons.indexOf(button);
+      const next=event.key==='ArrowDown'?buttons[(i+1)%buttons.length]:
+                 event.key==='ArrowUp'?buttons[(i+buttons.length-1)%buttons.length]:
+                 event.key==='Home'?buttons[0]:event.key==='End'?buttons[buttons.length-1]:null;
+      if(next){event.preventDefault();next.focus();}
+    });
+  }
+  for (const hotspot of hotspots) hotspot.addEventListener('click',() => activate(hotspot.dataset.stage));
+  activate('capture');
+})();
+</script>
+<script id="nx4-capabilities-controller">
+/* NEXUS SECTION 04 / CAPABILITY SHOWCASE / V1 */
+(() => {
+  const root = document.querySelector('.nx4-section');
+  if (!root) return;
+  // Demonstration content is entirely fictional: no backend requests or user data.
+  const examples = {
+    locate: {
+      type:'KNOWLEDGE DISCOVERY',
+      question:'What did we decide about the autumn launch?',
+      answer:'The team agreed to move the launch to mid-October, allowing time to complete the accessibility review before release.',
+      sources:['Project notes','Meeting recap','Release plan'],
+      context:'Relevant information, connected.'
+    },
+    connect: {
+      type:'CONNECTED CONTEXT',
+      question:'Where are the onboarding changes documented?',
+      answer:'The onboarding update spans the welcome experience, support handoff, and revised help pages—three related pieces of one initiative.',
+      sources:['Workflow outline','Project brief','Support notes'],
+      context:'Connections across the work.'
+    },
+    resume: {
+      type:'DECISION CONTINUITY',
+      question:'Why did we choose a phased rollout?',
+      answer:'The team wanted feedback from a smaller group before expanding access, so the rollout was divided into stages with a review after each one.',
+      sources:['Decision summary','Rollout plan','Team recap'],
+      context:'The reasoning stays accessible.'
+    }
+  };
+  const tabs = Array.from(root.querySelectorAll('.nx4-tab'));
+  const panel = root.querySelector('#nx4-demo');
+  const el = id => root.querySelector('#'+id);
+  const sources = el('nx4-sources');
+  function activate(key, moveFocus=false) {
+    const item=examples[key];
+    if (!item) return;
+    root.dataset.view=key;
+    tabs.forEach(tab => {
+      const active = tab.dataset.view===key;
+      tab.classList.toggle('is-active',active);
+      tab.setAttribute('aria-selected',String(active));
+      tab.tabIndex=active?0:-1;
+      if (active) panel.setAttribute('aria-labelledby',tab.id);
+      if (active && moveFocus) tab.focus();
+    });
+    el('nx4-query-type').textContent=item.type;
+    el('nx4-query').textContent=item.question;
+    el('nx4-answer').textContent=item.answer;
+    el('nx4-context-label').textContent=item.context;
+    sources.replaceChildren(...item.sources.map(value=>{
+      const span=document.createElement('span');
+      span.textContent=value;
+      return span;
+    }));
+  }
+  tabs.forEach(tab => {
+    tab.addEventListener('click',()=>activate(tab.dataset.view));
+    tab.addEventListener('keydown',event=>{
+      const i=tabs.indexOf(tab);
+      const target=event.key==='ArrowRight'?tabs[(i+1)%tabs.length]:
+                   event.key==='ArrowLeft'?tabs[(i+tabs.length-1)%tabs.length]:
+                   event.key==='Home'?tabs[0]:event.key==='End'?tabs[tabs.length-1]:null;
+      if(target){event.preventDefault();activate(target.dataset.view,true);}
+    });
+  });
+  activate('locate');
+})();
+</script>
+</body>
+</html>
