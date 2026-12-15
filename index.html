@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4H6RFCD6SK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4H6RFCD6SK');
+</script>
+<!-- End Google Analytics 4 -->
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Fringeline Studios — Digital Architecture &amp; Local Acquisition Engines</title>
@@ -58,6 +69,133 @@
     .arch-specs span:last-child { color: #ef4444; font-weight: 600; }
   </style>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+
+<style>
+/* FLS VOLCANIC OFFER GLASS V4 */
+/* Precision molten obsidian — homepage offer cards only */
+
+body.signature-home .card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background: linear-gradient(
+    155deg,
+    #1b1217 0%,
+    #09080b 42%,
+    #070609 72%,
+    #19090f 100%
+  ) !important;
+
+  border: 1px solid rgba(192, 65, 77, .47) !important;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 229, 232, .15),
+    inset 0 -1px 0 rgba(197, 42, 55, .18),
+    0 14px 38px rgba(0, 0, 0, .52),
+    0 0 14px rgba(184, 25, 42, .09) !important;
+
+  transition:
+    border-color .4s ease,
+    box-shadow .4s ease !important;
+}
+
+/* Actual volcanic-glass artwork beneath the content */
+body.signature-home .card::before {
+  content: "" !important;
+  display: block !important;
+
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  border-radius: inherit;
+
+  background:
+    url("fringeline_volcanic_glass.png")
+    center / 100% 100% no-repeat;
+
+  opacity: .62;
+
+  transition: opacity .4s ease !important;
+}
+
+/* Sculpted shadow and delicate optical reflections */
+body.signature-home .card::after {
+  content: "" !important;
+  display: block !important;
+
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  border-radius: inherit;
+
+  background:
+    radial-gradient(
+      ellipse 75% 24% at 28% 0%,
+      rgba(255, 224, 224, .11),
+      transparent 78%
+    ),
+    radial-gradient(
+      ellipse 72% 26% at 70% 105%,
+      rgba(195, 30, 45, .12),
+      transparent 80%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,.04) 0%,
+      transparent 30%,
+      rgba(0,0,0,.16) 72%,
+      rgba(0,0,0,.25) 100%
+    );
+}
+
+/* All original text, buttons and elements remain above the glass */
+body.signature-home .card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Featured offer: slightly brighter resting illumination */
+body.signature-home .card.featured {
+  border-color: rgba(211, 80, 88, .64) !important;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 230, 233, .20),
+    inset 0 -1px 0 rgba(222, 49, 61, .24),
+    0 17px 40px rgba(0,0,0,.54),
+    0 0 17px rgba(194,28,43,.13) !important;
+}
+
+/* Interactive illumination */
+body.signature-home .card:hover,
+body.signature-home .card:focus-within {
+  border-color: rgba(249, 111, 120, .82) !important;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255,236,238,.30),
+    inset 0 -1px 0 rgba(236,65,76,.36),
+    0 0 20px rgba(224,40,55,.20),
+    0 20px 44px rgba(0,0,0,.55) !important;
+}
+
+body.signature-home .card:hover::before,
+body.signature-home .card:focus-within::before {
+  opacity: .87;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.signature-home .card,
+  body.signature-home .card::before {
+    transition: none !important;
+  }
+}
+</style>
+
 </head>
 <body class="signature-home">
   <header>
