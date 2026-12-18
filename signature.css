@@ -434,13 +434,6 @@ summary:focus-visible {
     display: none;
 }
 
-.optical-environment {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    pointer-events: none;
-    z-index: 0;
-}
 
 .horizon-architecture {
     position: absolute;
@@ -1400,69 +1393,8 @@ summary:focus-visible {
         );
 }
 
-.flagship-atmosphere {
-    position: absolute;
-    inset: 0;
 
-    background:
-        conic-gradient(
-            from 140deg at 50% 28%,
-            transparent 0deg,
-            #df263512 20deg,
-            transparent 42deg,
-            transparent 70deg,
-            #ffffff08 90deg,
-            transparent 110deg,
-            transparent 360deg
-        );
 
-    mask-image:
-        radial-gradient(
-            ellipse at 50% 30%,
-            #000,
-            transparent 72%
-        );
-}
-
-.flagship-light-rail {
-    position: absolute;
-    left: 8%;
-    right: 8%;
-    top: 58%;
-    height: 1px;
-
-    background:
-        linear-gradient(
-            90deg,
-            transparent,
-            #67121d 15%,
-            #f13a47 43%,
-            #ffc5c5 50%,
-            #f13a47 57%,
-            #67121d 85%,
-            transparent
-        );
-
-    box-shadow:
-        0 0 18px #dc263660,
-        0 0 50px #dc263640;
-}
-
-.flagship-reflection {
-    position: absolute;
-    inset: 0;
-
-    background:
-        linear-gradient(
-            115deg,
-            transparent 36%,
-            #ffffff06 47%,
-            #ffffff0b 50%,
-            transparent 64%
-        );
-
-    opacity: .5;
-}
 
 .flagship-emblem img {
     filter:
@@ -1556,10 +1488,6 @@ summary:focus-visible {
             flagship-emerge .95s ease-out both;
     }
 
-    .flagship-reflection {
-        animation:
-            flagship-refraction 1.8s ease-out both;
-    }
 }
 
 /* Subtle physical response to pointer movement */
@@ -1577,15 +1505,7 @@ summary:focus-visible {
 
 @media (max-width: 640px) {
 
-    .flagship-atmosphere {
-        opacity: .5;
-    }
 
-    .flagship-light-rail {
-        left: 0;
-        right: 0;
-        opacity: .65;
-    }
 }
 
 @media (forced-colors: active) {
