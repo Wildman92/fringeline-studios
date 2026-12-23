@@ -964,14 +964,35 @@
   }
 }
   </script>
+<style>
+/* Nexus violet accents, scoped to the masthead and optical core */
+.nexus-page .nx6-intro h1 span {
+  width:fit-content;text-wrap:balance;
+  background-image:linear-gradient(100deg,#a9f6ff,#50edff 32%,#adacff 57%,#cb93ff 95%);
+}
+.nexus-page .nx6-action-secondary {border-color:#bb80ff;box-shadow:inset 0 0 0 .5px #bc89ff;}
+.nexus-page .nx6-action-secondary:hover {background:rgba(145,82,234,.17);box-shadow:0 0 16px #945cea3d;}
+.nexus-page .nx10-device::before {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:url("nexus_reference_finish_v10.png") center/100% 100% no-repeat;
+  filter:hue-rotate(56deg) saturate(1.13);
+  --nx-violet:radial-gradient(ellipse 21% 29% at 69% 48%,black 58%,transparent 100%),
+              radial-gradient(ellipse 14% 6% at 59% 75%,black 10%,transparent 100%);
+  -webkit-mask-image:var(--nx-violet);mask-image:var(--nx-violet);
+}
+.nexus-page .nx10-motion {z-index:1}
+@media(max-width:600px){.nexus-page .nx6-intro h1 span{background-image:linear-gradient(159deg,#8dfaff 10%,#50edff 32%,#adaaff 55%,#ca91ff 80%);}}
+@media(forced-colors:active){.nexus-page .nx6-intro h1 span{-webkit-text-fill-color:currentColor}}
+</style>
 </head>
 <body class="nexus-page">
   <header class="nx6-header">
   <div class="wrap nx6-navigation">
     <a class="nx6-brand" href="nexus.html" aria-label="Mythos Nexus home">
       <svg class="nx6-brand-mark" viewBox="0 0 48 27" aria-hidden="true">
+        <defs><linearGradient id="nexus-mark-violet"><stop stop-color="#22eaff"/><stop offset=".4" stop-color="#22eaff"/><stop offset=".76" stop-color="#b46aff"/><stop offset="1" stop-color="#cb97ff"/></linearGradient></defs>
         <path d="M24 13.5 C14 1 2 3 2 13.5 C2 24 14 26 24 13.5 C34 1 46 3 46 13.5 C46 24 34 26 24 13.5 Z"
-          fill="none" stroke="currentColor" stroke-width="1.8"/>
+          fill="none" stroke="url(#nexus-mark-violet)" stroke-width="1.8"/>
       </svg>
       <span>MYTHOS NEXUS</span>
     </a>
@@ -1000,7 +1021,7 @@
     <div class="nx10-device" aria-label="Mythos Nexus cinematic optical intelligence core">
       <img class="nx10-glass" src="nexus_reference_finish_v10.png"
            width="1100" height="532" decoding="async" fetchpriority="high"
-           alt="Sculpted dark sapphire intelligence panel with cyan and amber illuminated edges, a luminous infinity circuit and reflections across a glass surface." />
+           alt="Sculpted dark sapphire intelligence panel with cyan and amber illuminated edges, a luminous cyan and violet infinity circuit and reflections across a glass surface." />
       <svg class="nx10-motion" viewBox="0 0 1100 532" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
         <defs>
           <path id="nx10-orbit" d="M550 255
